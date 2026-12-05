@@ -29,3 +29,9 @@
 - Vercelプロジェクト: keito-renkei-guide（team: yamahei21pythons-projects）、Git連携 = このリポジトリの main、Root Directory = `site`
 - main に push すれば自動で本番更新される。ガイドを直したら `python3 build-site.py` で site/ を再生成してから push する
 - **コミット作者の注意**: Vercel はコミット作者が連携アカウントでない private repo のデプロイを BLOCKED する。このrepoで作業するときは作者を `yamahei21python <yamahei21python@gmail.com>` に固定すること（repo-local の user.name / user.email、または `git -c user.name=... -c user.email=...`）
+
+## 表記ルール（ガイド共通）
+
+- 大見出し（h2）は「1. タイトル」形式の連番に統一する。「第◯部」「第◯章」は使わない
+- 中見出し（h3）は番号を付けない
+- チェックリストのような付属セクションも連番に含める（例: 申込書ガイドの「3. 提出前チェックリスト」）
