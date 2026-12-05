@@ -1,3 +1,24 @@
-# keito-renkei-guide
+# 系統連系 実務ガイド（専用フォルダ）
 
-系統連系ガイド用リポジトリ（private）。
+系統連系まわりの調査と実務ガイドをここに集める。今後この関係の調査はこのフォルダ配下に足していく。
+
+## 構成
+
+- `index.html` — 表紙。各ガイドへのリンクカード
+- `guide.css` — 全ガイド共通のCSS（B: カード型）。各HTMLには同じ内容を埋め込んであるので、デザインを変えるときは guide.css を直してから各HTMLの style に反映する
+- `setsuzoku-kento-battery/` — 調査「接続検討申込書記載例 蓄電池向け」
+  - `guide.html` — 申込書の書き方＋変更の仕分けの実務ガイド
+  - `kakikata-guide.md` / `henkou-guide.md` — 原文（出典つき）
+  - `sources/` — 収集した原文、`map.md` / `log.md` / `report.html` / `digest.html` — いもずる調査の記録
+- `kouji-futankin/` — 調査「工事費負担金」
+  - `futankin-guide.html` — 負担金のまとめガイド
+  - `futankin-guide.md` — 同内容のMarkdown版
+  - `sources/` — 収集した原文（監視等委員会「調達単価及び工事費負担金工事の分析」2019を含む）、`map.md` / `log.md` / `report.html` / `digest.html`
+- `design-samples/` — デザイン検討時のサンプル（A: 文書型 / B: カード型。採用はB）
+- `site/` — Vercel公開用ツリー（表紙・guide.css・ガイド2本だけ。相対リンク＋CSSファイル参照）。`python3 build-site.py` で作業場のガイドから再生成する
+
+## 新しい調査を足すときの手順
+
+1. このフォルダ配下に調査フォルダを作り、いもずる式に原文を集める（sources/、map.md、log.md）
+2. ガイドHTMLを作る。CSSは guide.css の内容をそのまま埋め込む（UI統一のため）
+3. `index.html`（表紙）にリンクカードを1枚足す
