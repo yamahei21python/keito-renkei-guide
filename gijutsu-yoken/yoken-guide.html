@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>技術要件の具体値（系統用蓄電池向け）</title>
+<style>
+/* 系統連系 実務ガイド 共通CSS（B: カード型） */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; color: #222; background: #f2f3f5; line-height: 1.8; }
+.wrap { max-width: 880px; margin: 0 auto; padding: 28px 20px 56px; }
+header { padding: 4px 2px 14px; }
+h1 { font-size: 24px; margin: 0 0 6px; }
+header p, .lead { color: #555; font-size: 14.5px; margin: 0; }
+nav.toc { display: flex; gap: 8px; flex-wrap: wrap; margin: 16px 0 4px; }
+nav.toc a { font-size: 13px; color: #446; border: 1px solid #446; border-radius: 999px; padding: 3px 12px; text-decoration: none; background: #fff; }
+section, .card { background: #fff; border: 1px solid #ddd; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,.06); padding: 20px 24px; margin: 16px 0; }
+h2 { font-size: 19px; margin: 0 0 12px; }
+h3 { font-size: 16px; margin: 20px 0 8px; }
+h3:first-of-type { margin-top: 6px; }
+p, li { font-size: 14.5px; }
+ul, ol { padding-left: 22px; margin: 6px 0; }
+table { border-collapse: collapse; width: 100%; margin: 10px 0 16px; font-size: 13.5px; }
+th, td { border: 1px solid #ccc; padding: 7px 10px; vertical-align: top; text-align: left; }
+th { background: #f0f2f7; }
+.src { color: #666; font-size: 12px; }
+.callout { border: 1px solid #d8a37a; background: #fdf6ef; border-radius: 6px; padding: 10px 14px; margin: 12px 0; font-size: 14.5px; }
+.callout.blue { border-color: #99b; background: #f4f6fb; }
+.tag { display: inline-block; font-size: 12px; font-weight: bold; border-radius: 999px; padding: 1px 10px; margin-right: 6px; color: #fff; }
+.tag.a { background: #5a8a5a; } .tag.b { background: #446; } .tag.c { background: #b8860b; } .tag.d { background: #b3541e; }
+ul.check { list-style: none; padding-left: 4px; }
+ul.check li::before { content: "☐ "; }
+.sub { color: #555; font-size: .92em; }
+.card h2 { margin-top: 0; }
+.card a { color: #446; }
+footer { color: #666; font-size: 12.5px; margin-top: 20px; }
+
+</style></head><body>
+<h1>技術要件の具体値（系統用蓄電池向け）</h1>
+<p>数値はすべて原文からの引用で、出典は各節末尾。原文は <code>gijutsu-yoken/sources/</code> に保存。系統連系規程（JEAC 9701）本体は有料書籍のため、無料で引ける公式資料（JESC追補版・資源エネルギー庁ガイドライン・各社の技術要件・JET認証の手引き）で押さえている。</p>
+<h2>1. 電圧の維持と変動対策</h2>
+<ul><li>維持の基準は低圧需要家の電圧で、<strong>101±6V（100V系）、202±20V（200V系）</strong>。</li><li>逸脱のおそれがある場合は設置者側が対策を施す。対策のメニューは、進相無効電力制御・力率一定制御・出力制御（資源エネルギー庁ガイドライン）、進相運転・コンデンサ制御・PCS力率一定制御・SVC（東電PG 設備設計）など。</li></ul>
+<h2>2. 力率の具体値</h2>
+<ul><li>原則は<strong>系統側からみて遅れ85%以上、進み力率は禁止</strong>。やむを得ない場合は遅れ80%まで制御してよい（東電PG・関西電力送配電で一致）。</li><li>PCSの力率一定制御の設定範囲は<strong>80%〜100%、1%刻み</strong>（グリッドコード検討会資料）。</li><li>逆変換装置（PCS）には運転力率で遅れ95%という扱いもある。</li><li><strong>蓄電池の例外</strong>: 充電時に限って進み力率（系統側）も可とする扱いが、2024年12月の改正で明確化された（JESC追補版）。</li></ul>
+<h2>3. 高調波</h2>
+<ul><li>逆変換装置からの流出電流は、<strong>総合電流歪率5%以下・各次電流歪率3%以下</strong>（東電PG・関西で一致）。</li><li>需要家側は「特定のお客さま」について、次数ごとに定めた上限値（契約電力1kWあたりの表値×契約電力）を超えないことが求められる。</li></ul>
+<h2>4. 単独運転防止</h2>
+<ul><li>保護リレー（OVR・UVR・OFR・UFR）に加え、<strong>受動的方式と能動的方式を組み合わせた単独運転検出機能が必須</strong>。整定値の例は系統連系規程による。</li><li>逆潮流なしの場合は、逆電力リレー（RPR）と周波数低下リレーの設置が原則（詳細は6と、本人の別調査 rpr-report）。</li><li>省略できる場合もある: 専用線での高速検出ができる場合や、出力容量が受電電力に比べて極めて小さく単独運転検出で高速に解列できる場合。</li></ul>
+<h2>5. FRT要件（事故時運転継続）</h2>
+<ul><li>電圧低下への耐量は電源種別ごとに、残電圧の区分（20%以上／20%未満／52%以上・位相変化あり）で定められる。</li><li><strong>蓄電池の値</strong>: 電圧低下の継続時間は<strong>0.3秒以下</strong>に耐え、復帰後は<strong>1.0秒以内に出力の80%以上へ復帰</strong>すること。RPR設置時は協調のため0.4秒以内の復帰でもよい。</li><li>周波数側は、ステップ状の+0.8Hz変動に3サイクル継続、ランプ状の±2Hz/s変動への耐量、上限51.5Hz・下限47.5Hz。</li><li>周波数低下リレー（UFR）の標準値は、FRT適用設備で47.5Hz（東日本）／57.0Hz（西日本）、時限は最大2秒。</li><li>RoCoF（周波数変化率）耐量はグリッドコード検討会で見直しが審議中であり、今後変わりうる。</li></ul>
+<h2>6. 保護リレーの整定値と出力制御の仕様</h2>
+<p>系統連系規程の整定範囲の例（JET「系統連系保護装置等認証の手引き」）:</p>
+<table><tr><th>リレー</th><th>整定範囲の例</th><th>時限</th></tr><tr><td>過電圧（OVR）</td><td>定格の110〜120%</td><td>0.5〜2秒</td></tr><tr><td>不足電圧（UVR）</td><td>定格の80〜90%</td><td>0.5〜2秒</td></tr><tr><td>周波数上昇（OFR）</td><td>50.5〜51.5Hz／60.6〜61.8Hz</td><td>0.5〜2秒</td></tr><tr><td>周波数低下（UFR）</td><td>47.5〜49.5Hz／57.0〜59.4Hz</td><td>0.5〜2秒</td></tr></table>
+<ul><li><strong>RPR（逆電力継電器）</strong>: 特別高圧・逆潮流なしでRPRを足すのは、周波数リレーで検出・保護できないおそれがあるとき。整定は<strong>発電設備の定格出力の5〜10%程度、時限0.5〜2秒程度</strong>が標準。検出出力は自動復帰で、復帰時間は200ms±100ms。再連系は復電後に一定時間の投入阻止を確認してから（詳細は rpr-report）。</li><li><strong>出力制御の技術仕様</strong>（中部電力PG仕様書）: 制御は定格出力の<strong>1%単位</strong>、精度は±5%以内、出力変化時間は5〜10分。専用線オンラインの蓄電所は、中央給電指令所のシステムからの需給制御指令の対象になる。</li></ul>
+</body></html>

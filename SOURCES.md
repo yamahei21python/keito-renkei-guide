@@ -32,3 +32,24 @@ PDF原典はリポジトリに含めていないため、取得元のURLをこ�
 - tepco-2026-takusou-yakkan（kouji-futankin）: https://www4.tepco.co.jp/pg/consignment/notification/pdf/takusou_yakkan20260213.pdf
 - tohoku-2026-fu-mina7（kouji-futankin）: https://nw.tohoku-epco.co.jp/consignment/system/map/pdf/fu_mina7.pdf
 - egc-2019-chotatsu-bunseki（kouji-futankin）: https://www.emsc.meti.go.jp/info/public/pdf/20190328001h.pdf
+- occto-2025-nonfirm（setsuzoku-keitai）: https://www.occto.or.jp/assets/grid/business/documents/NF_setsuzokuriyou_20251001.pdf
+- occto-2025-battery-rule（setsuzoku-keitai）: https://www.occto.or.jp/assets/grid/business/documents/chikudenchi_20250901.pdf
+- occto-2020-n1densei（setsuzoku-keitai）: https://www.occto.or.jp/access/oshirase/2018/files/20201001_n-1densei_r.pdf
+- meti-2026-wg-battery（setsuzoku-keitai）: https://www.meti.go.jp/shingikai/enecho/denryoku_gas/saisei_kano/smart_power_grid_wg/pdf/007_01_01.pdf
+- occto-2026-seibi103（setsuzoku-keitai）: https://www.occto.or.jp/assets/iinkai/kouikikeitouseibi/103/seibi_103_03_01.pdf
+- tepco-2026-tokyo23-map（setsuzoku-keitai）: https://www.tepco.co.jp/pg/consignment/system/pdf/tokyo23_yosochoryu.pdf
+- infrakaihatsu-2026-capacity-map（setsuzoku-keitai）: https://infrakaihatsu.com/blog/ja/japan-grid-capacity-maps
+- ownerside-2026-nonfirm（setsuzoku-keitai）: https://ownerside.lom-inc.jp/media/nonfirm-curtailment/
+- eins-2026-charge-constraints（setsuzoku-keitai）: https://eins-energy.jp/battery-charging-discharging-constraints/
+- kyoto-u-2026-connect-manage（setsuzoku-keitai）: http://www.econ.kyoto-u.ac.jp/renewable_energy/stage2/contents/column0324.html
+- jesc-2026-jeac9701-amd（gijutsu-yoken）: https://www.jesc.gr.jp/jesc-assent/pdf/private/e0019_2025amd2.pdf
+- meti-2026-hinshitsu-gl（gijutsu-yoken）: https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000322029
+- tepco-2026-renkei-yoken（gijutsu-yoken）: https://www.tepco.co.jp/pg/consignment/notification/pdf/keitou_renkei20260722.pdf
+- tepco-2023-setsubi-sekkei（gijutsu-yoken）: https://www4.tepco.co.jp/pg/consignment/rule-tr-dis/pdf/setuse3-j20230403.pdf
+- kansai-2022-renkei-yoken（gijutsu-yoken）: https://www.kansai-td.co.jp/consignment/agreement/pdf/202201_ktrenkei_dt.pdf
+- jet-2025-hogo-tebiki（gijutsu-yoken）: https://www.jet.or.jp/common/data/products/protection/tebiki_202505.pdf
+- chuden-2023-seigyo-spec（gijutsu-yoken）: https://powergrid.chuden.co.jp/resource/goannai/ippan/powerconnection/facility/fcl_koukai/fcl_koukai_02.pdf
+- chuden-2026-online-spec（gijutsu-yoken）: https://powergrid.chuden.co.jp/resource/anteikyokyu/choseiryoku/jukyuchosei/cho_online/cho_online_06.pdf
+- occto-2025-gridcode22（gijutsu-yoken）: https://www.occto.or.jp/assets/iinkai/gridcode/22/gridcode_22_03.pdf
+- mpmgmt-2026-frt（gijutsu-yoken）: https://energy.mpmgmt.co.jp/blog/grid-interconnection-frt-voltage-frequency-pcs
+- rpr-report（gijutsu-yoken）: 本人の別調査の成果物（Mac ~/Myproject/playground/rpr-report/、URLなし）
