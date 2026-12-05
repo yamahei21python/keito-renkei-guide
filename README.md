@@ -22,7 +22,8 @@
   - `sources/rpr-report/` — 本人の別調査「RPR（逆電力継電器）」の成果物（report.html / digest.html）
   - `sources/` — 収集した原文（監視等委員会「調達単価及び工事費負担金工事の分析」2019を含む）、`map.md` / `log.md` / `report.html` / `digest.html`
 - `design-samples/` — デザイン検討時のサンプル（A: 文書型 / B: カード型。採用はB）
-- `site/` — Vercel公開用ツリー（表紙・guide.css・ガイド4本だけ。相対リンク＋CSSファイル参照）。`python3 build-site.py` で作業場のガイドから再生成する
+- `site/` — Vercel公開用ツリー（表紙・guide.css・ガイド4本だけ。相対リンク＋CSSファイル参照）。
+- **生成の共通化（2026-12-05）**: 全ページは `build-site.py` が単一ビルダーとして生成する。各ガイドの編集対象はフラグメント（`<フォルダ>/body.html`、表紙は `index-body.html`）だけ。Markdown原稿のあるガイド（接続形態・技術要件）は `md2guide.py` が md→body.html 変換を担い、build-site.py が自動で呼ぶ。全文HTMLを手書き・手編集しない（構造のばらつき防止）。`python3 build-site.py` で再生成する
 
 ## 新しい調査を足すときの手順
 

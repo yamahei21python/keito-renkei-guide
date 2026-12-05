@@ -1,6 +1,18 @@
-import re, sys, html as H
-def conv(md, title):
-    out=[]; lines=md.split('\n'); i=0; intable=False
+#!/usr/bin/env python3
+"""Markdownのガイド原稿 → body.html フラグメント変換（このフォルダ専用）。
+全文HTMLは作らない。組み立ては build-site.py が一元的に行う。
+フラグメントは .wrap の中身（h1〜、h2ごとに <section> 化）だけを返す。"""
+import re, html as H
+from pathlib import Path
+
+def inline(s):
+    s=H.escape(s)
+    s=re.sub(r'\*\*(.+?)\*\*', r'<strong>\1</strong>', s)
+    s=re.sub(r'`(.+?)`', r'<code>\1</code>', s)
+    return s
+
+def conv(md):
+    out=[]; lines=md.split('\n'); i=0
     while i < len(lines):
         ln=lines[i]
         if ln.startswith('|'):
@@ -14,31 +26,18 @@ def conv(md, title):
             out.append(t+'</table>'); continue
         i+=1
         if ln.startswith('# '): out.append(f'<h1>{H.escape(ln[2:])}</h1>')
-        elif ln.startswith('## '):
-            t=ln[3:]
-            out.append(f'<h2>{H.escape(t)}</h2>')
+        elif ln.startswith('## '): out.append(f'<h2>{H.escape(ln[3:])}</h2>')
         elif ln.startswith('- '):
-            items=[]
-            items.append(ln[2:])
+            items=[ln[2:]]
             while i < len(lines) and lines[i].startswith('- '): items.append(lines[i][2:]); i+=1
             out.append('<ul>'+''.join(f'<li>{inline(x)}</li>' for x in items)+'</ul>')
-        elif ln.strip():
-            out.append(f'<p>{inline(ln)}</p>')
-    return '\n'.join(out)
-def inline(s):
-    s=H.escape(s)
-    s=re.sub(r'\*\*(.+?)\*\*', r'<strong>\1</strong>', s)
-    s=re.sub(r'`(.+?)`', r'<code>\1</code>', s)
-    return s
-css=open('/home/hatch/research/keito-renkei/guide.css').read()
-for src, dst, title in [
-  ('/home/hatch/research/keito-renkei/setsuzoku-keitai/keitai-guide.md','/home/hatch/research/keito-renkei/setsuzoku-keitai/keitai-guide.html','接続形態と空容量の読み方（系統用蓄電池向け）'),
-  ('/home/hatch/research/keito-renkei/gijutsu-yoken/yoken-guide.md','/home/hatch/research/keito-renkei/gijutsu-yoken/yoken-guide.html','技術要件の具体値（系統用蓄電池向け）')]:
-    body=conv(open(src).read(), title)
-    # 既存ガイドと同じ構造に整える: .wrap で囲み、h2 ごとに <section>（白カード）化する
+        elif ln.strip(): out.append(f'<p>{inline(ln)}</p>')
+    body='\n'.join(out)
     parts=re.split(r'(?=<h2>)', body)
-    body=(parts[0] + ''.join(f'<section>\n{p}</section>\n' for p in parts[1:]))
-    body=f'<div class="wrap">\n{body}</div>'
-    doc=f'<!doctype html>\n<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">\n<title>{title}</title>\n<style>\n{css}\n</style></head><body>\n{body}\n</body></html>\n'
-    open(dst,'w').write(doc)
-    print(dst, len(doc.encode()))
+    return parts[0] + ''.join(f'<section>\n{p}</section>\n' for p in parts[1:])
+
+ROOT=Path(__file__).parent
+for src, dst in [('setsuzoku-keitai/keitai-guide.md','setsuzoku-keitai/body.html'),
+                 ('gijutsu-yoken/yoken-guide.md','gijutsu-yoken/body.html')]:
+    (ROOT/dst).write_text(conv((ROOT/src).read_text()))
+    print('fragment:', dst)
