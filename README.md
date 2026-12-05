@@ -22,3 +22,10 @@
 1. このフォルダ配下に調査フォルダを作り、いもずる式に原文を集める（sources/、map.md、log.md）
 2. ガイドHTMLを作る。CSSは guide.css の内容をそのまま埋め込む（UI統一のため）
 3. `index.html`（表紙）にリンクカードを1枚足す
+
+## 公開（Vercel）
+
+- 本番URL: https://keito-renkei-guide.vercel.app （`/`・`/setsuzoku/`・`/futankin/`・`/guide.css`）
+- Vercelプロジェクト: keito-renkei-guide（team: yamahei21pythons-projects）、Git連携 = このリポジトリの main、Root Directory = `site`
+- main に push すれば自動で本番更新される。ガイドを直したら `python3 build-site.py` で site/ を再生成してから push する
+- **コミット作者の注意**: Vercel はコミット作者が連携アカウントでない private repo のデプロイを BLOCKED する。このrepoで作業するときは作者を `yamahei21python <yamahei21python@gmail.com>` に固定すること（repo-local の user.name / user.email、または `git -c user.name=... -c user.email=...`）
