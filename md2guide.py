@@ -35,6 +35,10 @@ for src, dst, title in [
   ('/home/hatch/research/keito-renkei/setsuzoku-keitai/keitai-guide.md','/home/hatch/research/keito-renkei/setsuzoku-keitai/keitai-guide.html','接続形態と空容量の読み方（系統用蓄電池向け）'),
   ('/home/hatch/research/keito-renkei/gijutsu-yoken/yoken-guide.md','/home/hatch/research/keito-renkei/gijutsu-yoken/yoken-guide.html','技術要件の具体値（系統用蓄電池向け）')]:
     body=conv(open(src).read(), title)
+    # 既存ガイドと同じ構造に整える: .wrap で囲み、h2 ごとに <section>（白カード）化する
+    parts=re.split(r'(?=<h2>)', body)
+    body=(parts[0] + ''.join(f'<section>\n{p}</section>\n' for p in parts[1:]))
+    body=f'<div class="wrap">\n{body}</div>'
     doc=f'<!doctype html>\n<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">\n<title>{title}</title>\n<style>\n{css}\n</style></head><body>\n{body}\n</body></html>\n'
     open(dst,'w').write(doc)
     print(dst, len(doc.encode()))
