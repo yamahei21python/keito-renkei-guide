@@ -5,7 +5,7 @@
 - 作業場版: CSSを <style> に埋め込んだ単独HTML
 - 公開版 site/: CSSは <link> 参照、表紙のリンクは相対パス化
 使い方: python3 build-site.py"""
-import subprocess, sys
+import subprocess, sys, re
 from pathlib import Path
 
 ROOT = Path(__file__).parent
@@ -22,7 +22,7 @@ def page(title, fragment, css_block):
 
 GUIDES = [
     # (フォルダ, 単独HTML名, タイトル, 公開スラッグ)
-    ('setsuzoku-kento-battery', 'guide.html', '接続検討申込書 実務ガイド（蓄電池向け）— 書き方と提出後の変更', 'setsuzoku'),
+    ('setsuzoku-kento-battery', 'guide.html', '接続検討申込書 実務ガイド（系統用蓄電池向け）', 'setsuzoku'),
     ('kouji-futankin', 'futankin-guide.html', '工事費負担金（系統連系）まとめ', 'futankin'),
     ('setsuzoku-keitai', 'keitai-guide.html', '接続形態と空容量の読み方（系統用蓄電池向け）', 'keitai'),
     ('gijutsu-yoken', 'yoken-guide.html', '技術要件の具体値（系統用蓄電池向け）', 'yoken'),
@@ -33,6 +33,7 @@ SITE.mkdir(exist_ok=True)
 
 for folder, standalone, title, slug in GUIDES:
     frag = (ROOT / folder / 'body.html').read_text()
+    frag = re.sub(r'<h1>.*?</h1>', f'<h1>{title}</h1>', frag, count=1)  # h1は正準タイトルで固定
     (ROOT / folder / standalone).write_text(page(title, frag, f'<style>\n{CSS}\n</style>'))
     d = SITE / slug; d.mkdir(exist_ok=True)
     (d / 'index.html').write_text(page(title, frag, '<link rel="stylesheet" href="../guide.css">'))
@@ -44,4 +45,11 @@ site_cover = cover_frag
 for folder, standalone, _t, slug in GUIDES:
     site_cover = site_cover.replace(f'sandbox://research/keito-renkei/{folder}/{standalone}', f'{slug}/')
 (SITE / 'index.html').write_text(page('系統連系 実務ガイド', site_cover, '<link rel="stylesheet" href="guide.css">'))
+# 表紙カードのタイトルが各ガイドの正準タイトルと一致するか検証（ずれていたら落とす）
+cards = dict(re.findall(r'href="([a-z]+/)"><a[^>]*>|href="([a-z]+/)"', site_cover)) if False else {}
+for m in re.finditer(r'<h2><a href="([a-z]+/)">([^<]+)</a></h2>', site_cover):
+    slug, card_title = m.group(1), m.group(2)
+    canon = {g[3] + '/': g[2] for g in GUIDES}[slug]
+    assert card_title == canon, f'表紙タイトル不一致: {slug} 表紙={card_title} 正準={canon}'
+print('cover titles verified')
 print('built: cover')
