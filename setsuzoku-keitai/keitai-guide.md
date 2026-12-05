@@ -1,6 +1,5 @@
 # 接続形態と空容量の読み方（系統用蓄電池向け）
 
-出典は各節末尾。原文は `setsuzoku-keitai/sources/` に保存。抜き書きの照合済みレポートは同フォルダの report.html / digest.html。
 
 ## 1. 接続形態の全体像
 
