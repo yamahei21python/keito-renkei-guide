@@ -5,7 +5,7 @@
    "quotes": [
     {
      "file": "occto-2026-shishin.txt",
-     "line": 1799,
+     "line": 1761,
      "text": "第１０３条 系統連系希望者は、連系承諾後１か月以内に、一般送配電事業者"
     },
     {
@@ -41,12 +41,12 @@
     },
     {
      "file": "occto-2023-seibi70-battery.txt",
-     "line": 205,
+     "line": 204,
      "text": "一般負担の上限超過額（特定負担）＝ 対策工事の一般負担額 ー 一般負担上限額(電源容量(kW)×4.1万円／kW)"
     },
     {
      "file": "occto-2026-shishin.txt",
-     "line": 1847,
+     "line": 1808,
      "text": "第１０６条 発電設備等の系統連系工事、電源接続案件一括検討プロセス又は"
     },
     {
@@ -62,13 +62,14 @@
    "quotes": [
     {
      "file": "tohoku-2026-fu-mina7.txt",
-     "line": 876,
+     "line": 870,
      "text": "・電源線（アクセス線）の新設は，起因者"
     },
     {
      "file": "tohoku-2026-fu-mina7.txt",
      "line": 807,
-     "text": "の起因となる系統連系順位以降の者の最大"
+     "text": "の起因となる系統連系順位以降の者の最大",
+     "end": 809
     },
     {
      "file": "hepco-2026-cc-battery.txt",
@@ -77,7 +78,7 @@
     },
     {
      "file": "tepco-2026-takusou-yakkan.txt",
-     "line": 6726,
+     "line": 6537,
      "text": "原則としてすべての場合"
     }
    ],
@@ -88,17 +89,17 @@
    "quotes": [
     {
      "file": "tepco-2026-takusou-yakkan.txt",
-     "line": 6691,
+     "line": 6503,
      "text": "71   工事費負担金の申受けおよび精算"
     },
     {
      "file": "occto-2026-shishin.txt",
-     "line": 1729,
+     "line": 1693,
      "text": "第９７条 一般送配電事業者及び配電事業者は、前条又は第１２３条の４の回"
     },
     {
      "file": "occto-2026-shishin.txt",
-     "line": 1735,
+     "line": 1699,
      "text": "一 系統連系希望者が、連系承諾後１か月を超えて第１０３条第１項に定め"
     },
     {
@@ -129,7 +130,7 @@
     },
     {
      "file": "occto-2023-seibi70-battery.txt",
-     "line": 212,
+     "line": 211,
      "text": "保証金 ＝ 接続検討回答の工事費負担金(消費税等相当額含む) × ５％"
     }
    ],
@@ -160,7 +161,7 @@
     },
     {
      "file": "occto-2023-seibi70-battery.txt",
-     "line": 204,
+     "line": 203,
      "text": "一般負担の上限超過額は、電源連系に伴う過度な一般負担を生じさせないことを目的に下式にて算出"
     }
    ],

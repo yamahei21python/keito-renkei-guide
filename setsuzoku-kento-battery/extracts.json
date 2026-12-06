@@ -10,7 +10,7 @@
     },
     {
      "file": "occto-2021-ak7-kaitosho-kisairei.txt",
-     "line": 676,
+     "line": 673,
      "text": "(a) 送配電等業務指針"
     },
     {
@@ -79,12 +79,12 @@
    "quotes": [
     {
      "file": "chuden-2026-tokko-kisairei.txt",
-     "line": 970,
+     "line": 967,
      "text": "様式５の４「単線結線図」や様式５の９「保護リレーブロック図」"
     },
     {
      "file": "hepco-2026-system-access-manual.txt",
-     "line": 3080,
+     "line": 3044,
      "text": "単線結線図、系統並解列箇所"
     }
    ],
@@ -116,12 +116,12 @@
    "quotes": [
     {
      "file": "occto-2021-ak7-kaitosho-kisairei.txt",
-     "line": 680,
+     "line": 677,
      "text": "(d) 電力品質確保に係る系統連系技術要件ガイドライン"
     },
     {
      "file": "occto-2021-ak7-kaitosho-kisairei.txt",
-     "line": 684,
+     "line": 681,
      "text": "(f) 系統連系規程※追補版を含む"
     },
     {

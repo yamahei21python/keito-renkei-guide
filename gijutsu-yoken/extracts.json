@@ -9,28 +9,27 @@
    "quotes": [
     {
      "file": "meti-2026-hinshitsu-gl.txt",
-     "line": 523,
+     "line": 516,
      "text": "１０１±６Ｖ、標準電圧２００Ｖに対しては２０２±２"
     },
     {
      "file": "meti-2026-hinshitsu-gl.txt",
-     "line": 541,
+     "line": 534,
      "text": "者において、進相無効電力制御機能、力率一定制御機能又は出力制御機能によ"
     },
     {
      "file": "tepco-2023-setsubi-sekkei.txt",
-     "line": 395,
+     "line": 393,
      "text": "適 正 値（ 101±6V，202±20V）を 逸 脱 す る お そ れ が あ る 場 合 に は ，自 動 的 に"
     },
     {
      "file": "tepco-2023-setsubi-sekkei.txt",
-     "line": 397,
-     "end": 395,
+     "line": 395,
      "text": "対策等とは，発電設備等の進相運転，力率改善用コンデンサの制御，パワ…償装置（ＳＶＣ）などによる対策となります。"
     },
     {
      "file": "tepco-2026-renkei-yoken.txt",
-     "line": 756,
+     "line": 746,
      "text": "の力率【80%～100%（1％刻み）】で進相運転を行う機能（力率一定制御）"
     }
    ]
@@ -56,12 +55,12 @@
     },
     {
      "file": "meti-2026-hinshitsu-gl.txt",
-     "line": 496,
+     "line": 490,
      "text": "こととし、力率を系統側からみて遅れ９５％以上とすればよいものとする。"
     },
     {
      "file": "meti-2026-hinshitsu-gl.txt",
-     "line": 491,
+     "line": 485,
      "text": "側からみて進み力率（蓄電設備側からみて遅れ力率）としてもよいものとす"
     },
     {
@@ -103,37 +102,37 @@
    "quotes": [
     {
      "file": "tepco-2026-renkei-yoken.txt",
-     "line": 579,
+     "line": 573,
      "text": "単独運転防止のため，過電圧リレー，不足電圧リレー，周波数上昇リレー，"
     },
     {
      "file": "tepco-2026-renkei-yoken.txt",
-     "line": 583,
+     "line": 577,
      "text": "を組み合わせた単独運転検出機能を有する装置を設置していただきます。"
     },
     {
      "file": "tepco-2026-renkei-yoken.txt",
-     "line": 596,
+     "line": 589,
      "text": "単独運転検出機能の整定値例は系統連系規程によります。"
     },
     {
      "file": "tepco-2026-renkei-yoken.txt",
-     "line": 1397,
+     "line": 1373,
      "text": "逆潮流が無い場合，単独運転防止のため，逆電力リレー及び周波数低下リ"
     },
     {
      "file": "tepco-2026-renkei-yoken.txt",
-     "line": 1411,
+     "line": 1387,
      "text": "出し，発電設備等が停止，または解列する場合は，逆電力リレーを省略でき"
     },
     {
      "file": "jet-2025-hogo-tebiki.txt",
-     "line": 623,
+     "line": 617,
      "text": "・受動的方式／能動的方式の検出要素には，単独運転を検出する際の要素（周波数変化率，電圧位"
     },
     {
      "file": "jet-2025-hogo-tebiki.txt",
-     "line": 744,
+     "line": 736,
      "text": "再並列時許容周波数対応については、出荷時整定値が 50.1Hz/60.1Hz の場合チェックをお願いし"
     }
    ]
@@ -149,12 +148,12 @@
     },
     {
      "file": "tepco-2026-renkei-yoken.txt",
-     "line": 375,
+     "line": 373,
      "text": "な影響を与えることを防止するため，発電設備等の種別毎に定められる FRT"
     },
     {
      "file": "tepco-2026-renkei-yoken.txt",
-     "line": 388,
+     "line": 385,
      "text": "残電圧 20%以上       残電圧 20%未満     残電圧 52%以上・位相"
     },
     {
@@ -169,12 +168,12 @@
     },
     {
      "file": "tepco-2026-renkei-yoken.txt",
-     "line": 416,
+     "line": 413,
      "text": "め,0.4 秒以内の復帰                    め,0.4 秒以内の復帰"
     },
     {
      "file": "jet-2025-hogo-tebiki.txt",
-     "line": 584,
+     "line": 579,
      "text": "周波数低下（UFR）            47.5Hz/57.0   2秒"
     },
     {
@@ -190,42 +189,42 @@
    "quotes": [
     {
      "file": "jet-2025-hogo-tebiki.txt",
-     "line": 586,
+     "line": 581,
      "text": "・系統連系規程における整定範囲例は下記になります。"
     },
     {
      "file": "jet-2025-hogo-tebiki.txt",
-     "line": 588,
+     "line": 583,
      "text": "交流過電圧（OVR）   110～120%     0.5～2 秒"
     },
     {
      "file": "jet-2025-hogo-tebiki.txt",
-     "line": 589,
+     "line": 584,
      "text": "交流不足電圧（UVR）  80～90%       0.5～2 秒"
     },
     {
      "file": "jet-2025-hogo-tebiki.txt",
-     "line": 590,
+     "line": 585,
      "text": "周波数上昇（OFR）   50.5～51.5Hz  0.5～2 秒"
     },
     {
      "file": "jet-2025-hogo-tebiki.txt",
-     "line": 592,
+     "line": 587,
      "text": "周波数低下（UFR）   47.5～49.5Hz  0.5～2 秒"
     },
     {
      "file": "tepco-2026-renkei-yoken.txt",
-     "line": 2593,
+     "line": 2544,
      "text": "護できないおそれがあるときは，逆電力リレーを設置していただきます。"
     },
     {
      "file": "chuden-2023-seigyo-spec.txt",
-     "line": 773,
+     "line": 769,
      "text": "◇ 定格出力の 1%単位での制御とすること。（出力上限値に対して瞬時値レベルで正"
     },
     {
      "file": "chuden-2023-seigyo-spec.txt",
-     "line": 757,
+     "line": 753,
      "text": "◇ PCS 等定格出力の 100→0％出力（0→100％出力）までの出力変化時間を，5～10 分"
     },
     {
