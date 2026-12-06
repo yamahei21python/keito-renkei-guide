@@ -250,6 +250,7 @@ const DATA = __DATA__;
 const LS_KEY = "moushikomi-sim-v1";
 let values = {};
 try { values = JSON.parse(localStorage.getItem(LS_KEY) || "{}"); } catch (e) { values = {}; }
+if (!values["1-17"]) values["1-17"] = "新規"; // 申込みの種類のデフォルトは新規
 
 const fieldIndex = {};
 const fieldForm = {};
@@ -393,7 +394,7 @@ document.addEventListener("change", e => {
   }
 });
 document.getElementById("btn-clear").addEventListener("click", () => {
-  if (confirm("入力をすべて消します。よろしいですか。")){ values = {}; save(); buildTabs(); document.querySelectorAll("[data-fid]").forEach(el => { if (el.type === "checkbox") el.checked = false; else el.value = ""; }); document.querySelectorAll('[id^="otherwrap-"]').forEach(w => w.style.display = "none"); refresh(); }
+  if (confirm("入力をすべて消します。よろしいですか。")){ values = { "1-17": "新規" }; save(); buildTabs(); document.querySelectorAll("[data-fid]").forEach(el => { if (el.type === "checkbox") el.checked = false; else el.value = ""; }); const s17 = document.querySelector('select[data-fid="1-17"]'); if (s17) s17.value = "新規"; document.querySelectorAll('[id^="otherwrap-"]').forEach(w => w.style.display = "none"); refresh(); }
 });
 
 // 参考情報
