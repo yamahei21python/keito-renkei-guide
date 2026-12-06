@@ -47,12 +47,22 @@ cover_frag = (ROOT / 'index-body.html').read_text()
 site_cover = cover_frag
 for folder, standalone, _t, slug in GUIDES:
     site_cover = site_cover.replace(f'sandbox://research/keito-renkei/{folder}/{standalone}', f'{slug}/')
+# シミュレーター（単一HTMLのまま site/simulator/ へ配置し、表紙からリンクする）
+sim_src = ROOT / 'simulator' / 'index.html'
+assert sim_src.exists(), 'simulator/index.html が無い。先に simulator/build.py を実行すること'
+sim_dir = SITE / 'simulator'; sim_dir.mkdir(exist_ok=True)
+(sim_dir / 'index.html').write_text(sim_src.read_text())
+site_cover = site_cover.replace('sandbox://research/keito-renkei/simulator/index.html', 'simulator/')
+print('built: simulator')
 (SITE / 'index.html').write_text(page('系統連系 実務ガイド', site_cover, '<link rel="stylesheet" href="guide.css">'))
 # 表紙カードのタイトルが各ガイドの正準タイトルと一致するか検証（ずれていたら落とす）
 cards = dict(re.findall(r'href="([a-z]+/)"><a[^>]*>|href="([a-z]+/)"', site_cover)) if False else {}
+canon_map = {g[3] + '/': g[2] for g in GUIDES}
 for m in re.finditer(r'<h2><a href="([a-z]+/)">([^<]+)</a></h2>', site_cover):
     slug, card_title = m.group(1), m.group(2)
-    canon = {g[3] + '/': g[2] for g in GUIDES}[slug]
+    if slug not in canon_map:
+        continue  # ガイド以外のカード（シミュレーター等）は正準タイトル検証の対象外
+    canon = canon_map[slug]
     assert card_title == canon, f'表紙タイトル不一致: {slug} 表紙={card_title} 正準={canon}'
 print('cover titles verified')
 print('built: cover')

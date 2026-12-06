@@ -1,0 +1,3769 @@
+{
+ "meta": {
+  "title": "接続検討申込書シミュレーター v1 入力項目データ",
+  "target": "東京電力パワーグリッド・高圧・系統用蓄電池単独の接続検討申込書（様式AP2高圧-202504／202604）",
+  "source_document": "~/research/keito-renkei/moushikomi-sim/work/fields-12.md",
+  "calculation": {
+   "A": "放電側の定格出力合計（プラス表記）",
+   "B": "充電側の定格出力合計（マイナス表記）",
+   "E": "自家消費電力の最大値",
+   "F": "自家消費電力の最小値",
+   "C": "最大受電電力 = A - F（自動計算）",
+   "D": "最小受電電力 = B - E（自動計算）"
+  }
+ },
+ "forms": [
+  {
+   "id": "form1",
+   "number": "様式1",
+   "title": "接続検討申込書",
+   "sections": [
+    {
+     "title": "日付・宛先・申込者",
+     "fields": [
+      {
+       "id": "1-1",
+       "label": "日付（年・月・日）",
+       "unit": null,
+       "required": "必須",
+       "input_type": "日付",
+       "options": null,
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:7-12"
+      },
+      {
+       "id": "1-2",
+       "label": "宛先",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:11-15",
+       "hint": "宛先は「東京電力パワーグリッド株式会社 御中」でかまいません"
+      },
+      {
+       "id": "1-3",
+       "label": "住所（郵便番号）",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:22-24",
+       "note": "記入方式は原文で「数値・自由記述」"
+      },
+      {
+       "id": "1-4",
+       "label": "住所",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:23-24"
+      },
+      {
+       "id": "1-5",
+       "label": "事業者名（フリガナ）",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:26-28"
+      },
+      {
+       "id": "1-6",
+       "label": "事業者名",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:15-30"
+      },
+      {
+       "id": "1-7",
+       "label": "代表者氏名",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:14-30",
+       "hint": "役職と氏名で記載します（例: 代表取締役 ○○ ○○）"
+      }
+     ]
+    },
+    {
+     "title": "（1）発電設備等設置者名又は発電者の名称",
+     "fields": [
+      {
+       "id": "1-8",
+       "label": "（1）発電設備等設置者名又は発電者の名称（フリガナ）",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:32-36"
+      },
+      {
+       "id": "1-9",
+       "label": "（1）発電設備等設置者名又は発電者の名称（仮称可）",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:33-36"
+      },
+      {
+       "id": "1-10",
+       "label": "一般送配電事業者又は配電事業者の同一法人又は親子法人等 該当有無",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "選択",
+       "options": [
+        "有",
+        "無"
+       ],
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:31-40"
+      }
+     ]
+    },
+    {
+     "title": "（2）発電所名",
+     "fields": [
+      {
+       "id": "1-11",
+       "label": "（2）発電所名（フリガナ）",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:41-44"
+      },
+      {
+       "id": "1-12",
+       "label": "（2）発電所名（仮称可）",
+       "unit": null,
+       "required": "必須",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:41-44"
+      }
+     ]
+    },
+    {
+     "title": "（3）発電設備等設置場所の住所",
+     "fields": [
+      {
+       "id": "1-13",
+       "label": "（3）発電設備等設置場所の住所",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:45-47"
+      },
+      {
+       "id": "1-14",
+       "label": "（3）受電設備の住所（受電設備の設置場所が発電設備と異なる場合）",
+       "unit": null,
+       "required": "条件付き必須",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": "受電設備の設置場所が発電設備と異なる場合",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:66-69",
+       "hint": "受電設備が発電設備と同じ場所なら、空欄のままにします（「同上」とは書きません）"
+      }
+     ]
+    },
+    {
+     "title": "（4）連系先一般送配電事業者又は配電事業者",
+     "fields": [
+      {
+       "id": "1-15",
+       "label": "（4）連系先一般送配電事業者又は配電事業者",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:49-51"
+      }
+     ]
+    },
+    {
+     "title": "（5）既設アクセス設備の有無",
+     "fields": [
+      {
+       "id": "1-16",
+       "label": "（5）既設アクセス設備の有無",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "選択",
+       "options": [
+        "有",
+        "無"
+       ],
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:53-59"
+      }
+     ]
+    },
+    {
+     "title": "（6）発電設備等変更の有無",
+     "fields": [
+      {
+       "id": "1-17",
+       "label": "（6）発電設備等変更の有無",
+       "unit": null,
+       "required": "必須",
+       "input_type": "選択",
+       "options": [
+        "新規",
+        "有［増設］"
+       ],
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:57-60、tepco-2026-koatu-tikudenti-kisairei.txt:101-104"
+      },
+      {
+       "id": "1-18",
+       "label": "（6）変更内容（変更「有」の場合）",
+       "unit": null,
+       "required": "条件付き必須",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": "（6）発電設備等変更の有無で変更「有」を選択した場合",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:59-60",
+       "hint": "新規の申込みでは空欄です。様式1（6）で「有［増設］」を選んだ場合だけ、変更の内容を書きます"
+      }
+     ]
+    },
+    {
+     "title": "（7）契約種別（予定）",
+     "fields": [
+      {
+       "id": "1-19",
+       "label": "（7）契約種別（予定）",
+       "unit": null,
+       "required": "必須",
+       "input_type": "選択",
+       "options": [
+        "一般送配電事業者又は配電事業者と受給契約を締結予定",
+        "上記以外の事業者と受給契約を締結予定",
+        "未定"
+       ],
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:62-65、tepco-2026-koatu-tikudenti-kisairei.txt:105-110",
+       "hint": "受給契約の相手方が決まっていない場合は「未定」を選べます"
+      }
+     ]
+    },
+    {
+     "title": "（8）負担可能上限額",
+     "fields": [
+      {
+       "id": "1-20",
+       "label": "（8）負担可能上限額（消費税等相当額含む）",
+       "unit": "円",
+       "required": "必須",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "source": "yonden-2026-koatu-kinyurei.txt:58-63、tepco-2026-koatu-tikudenti-kisairei.txt:112-122",
+       "note": "空欄不可（出典の表記は「必須・空欄不可」）"
+      }
+     ]
+    },
+    {
+     "title": "（9）配電用変電所・配電塔の増強希望の有無",
+     "fields": [
+      {
+       "id": "1-21",
+       "label": "（9）連系地点における最大の受電電力または最小の受電電力が全量連系できない場合の配電用変電所・配電塔の増強希望の有無",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "選択",
+       "options": [
+        "希望する",
+        "希望しない"
+       ],
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:121-140",
+       "hint": "増強工事の費用は、原則として申込者側の負担（工事費負担金）になる場合があります"
+      }
+     ]
+    },
+    {
+     "title": "（10）連絡先",
+     "subsections": [
+      {
+       "title": "申込書に関する連絡先窓口",
+       "fields": [
+        {
+         "id": "1-22",
+         "label": "（10）住所（郵便番号）",
+         "unit": null,
+         "required": "必須",
+         "input_type": "自由記述",
+         "options": null,
+         "condition": null,
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:141-146"
+        },
+        {
+         "id": "1-23",
+         "label": "（10）住所",
+         "unit": null,
+         "required": "必須",
+         "input_type": "自由記述",
+         "options": null,
+         "condition": null,
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:141-146"
+        },
+        {
+         "id": "1-24",
+         "label": "（10）事業者名",
+         "unit": null,
+         "required": "必須",
+         "input_type": "自由記述",
+         "options": null,
+         "condition": null,
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:141-149"
+        },
+        {
+         "id": "1-25",
+         "label": "（10）所属",
+         "unit": null,
+         "required": "必須",
+         "input_type": "自由記述",
+         "options": null,
+         "condition": null,
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:141-150"
+        },
+        {
+         "id": "1-26",
+         "label": "（10）担当者名",
+         "unit": null,
+         "required": "必須",
+         "input_type": "自由記述",
+         "options": null,
+         "condition": null,
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:141-151"
+        },
+        {
+         "id": "1-27",
+         "label": "（10）電話",
+         "unit": null,
+         "required": "必須",
+         "input_type": "自由記述",
+         "options": null,
+         "condition": null,
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:141-152"
+        },
+        {
+         "id": "1-28",
+         "label": "（10）e-mail",
+         "unit": null,
+         "required": "必須",
+         "input_type": "自由記述",
+         "options": null,
+         "condition": null,
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:141-153"
+        }
+       ]
+      },
+      {
+       "title": "申込書（技術的事項）に関する連絡先窓口（上記と異なる場合のみ記載）",
+       "fields": [
+        {
+         "id": "1-29",
+         "label": "（10）住所（郵便番号）",
+         "unit": null,
+         "required": "条件付き必須",
+         "input_type": "自由記述",
+         "options": null,
+         "condition": "申込書（技術的事項）に関する連絡先窓口が、申込書に関する連絡先窓口と異なる場合のみ記載",
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:154-156",
+         "hint": "申込書に関する連絡先窓口と同じ場合は、空欄のままにします（「同上」とは書きません）。異なる場合だけ記載します"
+        },
+        {
+         "id": "1-30",
+         "label": "（10）住所",
+         "unit": null,
+         "required": "条件付き必須",
+         "input_type": "自由記述",
+         "options": null,
+         "condition": "申込書（技術的事項）に関する連絡先窓口が、申込書に関する連絡先窓口と異なる場合のみ記載",
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:154-158",
+         "hint": "申込書に関する連絡先窓口と同じ場合は、空欄のままにします（「同上」とは書きません）。異なる場合だけ記載します"
+        },
+        {
+         "id": "1-31",
+         "label": "（10）事業者名",
+         "unit": null,
+         "required": "条件付き必須",
+         "input_type": "自由記述",
+         "options": null,
+         "condition": "申込書（技術的事項）に関する連絡先窓口が、申込書に関する連絡先窓口と異なる場合のみ記載",
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:154-159",
+         "hint": "申込書に関する連絡先窓口と同じ場合は、空欄のままにします（「同上」とは書きません）。異なる場合だけ記載します"
+        },
+        {
+         "id": "1-32",
+         "label": "（10）所属",
+         "unit": null,
+         "required": "条件付き必須",
+         "input_type": "自由記述",
+         "options": null,
+         "condition": "申込書（技術的事項）に関する連絡先窓口が、申込書に関する連絡先窓口と異なる場合のみ記載",
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:154-160",
+         "hint": "申込書に関する連絡先窓口と同じ場合は、空欄のままにします（「同上」とは書きません）。異なる場合だけ記載します"
+        },
+        {
+         "id": "1-33",
+         "label": "（10）担当者名",
+         "unit": null,
+         "required": "条件付き必須",
+         "input_type": "自由記述",
+         "options": null,
+         "condition": "申込書（技術的事項）に関する連絡先窓口が、申込書に関する連絡先窓口と異なる場合のみ記載",
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:154-161",
+         "hint": "申込書に関する連絡先窓口と同じ場合は、空欄のままにします（「同上」とは書きません）。異なる場合だけ記載します"
+        },
+        {
+         "id": "1-34",
+         "label": "（10）電話",
+         "unit": null,
+         "required": "条件付き必須",
+         "input_type": "自由記述",
+         "options": null,
+         "condition": "申込書（技術的事項）に関する連絡先窓口が、申込書に関する連絡先窓口と異なる場合のみ記載",
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:154-162",
+         "hint": "申込書に関する連絡先窓口と同じ場合は、空欄のままにします（「同上」とは書きません）。異なる場合だけ記載します"
+        },
+        {
+         "id": "1-35",
+         "label": "（10）e-mail",
+         "unit": null,
+         "required": "条件付き必須",
+         "input_type": "自由記述",
+         "options": null,
+         "condition": "申込書（技術的事項）に関する連絡先窓口が、申込書に関する連絡先窓口と異なる場合のみ記載",
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:154-163",
+         "hint": "申込書に関する連絡先窓口と同じ場合は、空欄のままにします（「同上」とは書きません）。異なる場合だけ記載します"
+        }
+       ]
+      },
+      {
+       "title": "送付先",
+       "fields": [
+        {
+         "id": "1-36",
+         "label": "（10）接続検討料請求書の送付先",
+         "unit": null,
+         "required": "未確認",
+         "input_type": "選択",
+         "options": [
+          "申込書に関する連絡先窓口と同じ"
+         ],
+         "condition": null,
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:164-167、yonden-2026-koatu-kinyurei.txt:102-104",
+         "note": "選択肢の全集合は原文から判読できず未確認。記入例・他社様式で確認できる値は「申込書に関する連絡先窓口と同じ」",
+         "allow_other": true,
+         "other_type": "自由記述"
+        },
+        {
+         "id": "1-37",
+         "label": "（10）接続検討回答書の送付先",
+         "unit": null,
+         "required": "未確認",
+         "input_type": "選択",
+         "options": [
+          "申込書に関する連絡先窓口と同じ"
+         ],
+         "condition": null,
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:164-167、yonden-2026-koatu-kinyurei.txt:105-106",
+         "note": "選択肢の全集合は原文から判読できず未確認。記入例・他社様式で確認できる値は「申込書に関する連絡先窓口と同じ」",
+         "allow_other": true,
+         "other_type": "自由記述"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "（11）特記事項",
+     "fields": [
+      {
+       "id": "1-38",
+       "label": "（11）特記事項：最寄りの電柱",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:159-171",
+       "hint": "設置場所の最寄りの電柱についている番号札の番号などを記載します"
+      },
+      {
+       "id": "1-39",
+       "label": "（11）特記事項：希望する売電方法",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "選択",
+       "options": [
+        "全量売電",
+        "余剰売電"
+       ],
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:164-171",
+       "note": "様式の注記「『全量売電』もしくは『余剰売電』でご記載ください」による"
+      },
+      {
+       "id": "1-40",
+       "label": "（11）特記事項：既設アクセス設備の受電地点特定番号",
+       "unit": null,
+       "required": "条件付き必須",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": "（5）既設アクセス設備が「有」で、既に受電地点特定番号を持っている場合",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:170-176",
+       "note": "03から始まる22桁の番号",
+       "hint": "既設アクセス設備が「有」で、受電地点特定番号（供給地点を特定するための番号）を既に持っている場合だけ記載します。新規の申込みでは空欄です"
+      }
+     ]
+    }
+   ],
+   "voltage": "両方"
+  },
+  {
+   "id": "form2",
+   "number": "様式2",
+   "title": "発電設備等の概要",
+   "sections": [
+    {
+     "title": "日付",
+     "fields": [
+      {
+       "id": "2-1",
+       "label": "日付（年・月・日）",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "日付",
+       "options": null,
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:189-194"
+      }
+     ]
+    },
+    {
+     "title": "1．希望時期",
+     "fields": [
+      {
+       "id": "2-2",
+       "label": "1.（1）アクセス設備の運用開始希望日（一般送配電等側設備への接続希望日）",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "日付",
+       "options": null,
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:190-199",
+       "hint": "接続検討の回答には原則3か月程度かかるため、申込日から余裕のある日付にします"
+      },
+      {
+       "id": "2-3",
+       "label": "1.（2）発電設備等の連系開始希望日（試運転）",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "日付",
+       "options": null,
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:190-204"
+      },
+      {
+       "id": "2-4",
+       "label": "1.（3）発電設備等の連系開始希望日（営業運転開始日）",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "日付",
+       "options": null,
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:190-207"
+      }
+     ]
+    },
+    {
+     "title": "2．希望受電電圧・予備電線路希望の有無",
+     "fields": [
+      {
+       "id": "2-5",
+       "label": "2.（1）希望受電電圧",
+       "unit": "kV",
+       "required": "未確認",
+       "input_type": "選択",
+       "options": [
+        "6.6"
+       ],
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:205-218",
+       "allow_other": true,
+       "note": "様式の注記では、連系エリアの託送供給等約款等が定める標準電圧をもとに6kV（6.6kV）で記載することとされている（高圧の標準電圧は6,000V）。接続検討の結果、希望受電電圧以外となる場合もある",
+       "other_type": "数値"
+      },
+      {
+       "id": "2-6",
+       "label": "2.（2）予備電線路希望の有無",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "選択",
+       "options": [
+        "有",
+        "無"
+       ],
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:208-237"
+      },
+      {
+       "id": "2-7",
+       "label": "2.（2）希望する予備送電サービス（有の場合）",
+       "unit": null,
+       "required": "条件付き必須",
+       "input_type": "選択",
+       "options": [
+        "A（常時利用変電所から、常時利用と同位の電圧で利用）",
+        "B（常時利用変電所以外の変電所、または常時利用と異なる電圧で利用）"
+       ],
+       "condition": "予備電線路希望の有無が「有」の場合",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:209-237",
+       "note": "定義は東京電力パワーグリッド「託送供給等約款」21（予備送電サービス）。料金は高圧の場合、予備送電サービス契約電力1kWにつき月額 A=87円62銭、B=109円20銭"
+      },
+      {
+       "id": "2-8",
+       "label": "2.（2）予備送電サービス契約電力（有の場合）",
+       "unit": "kW",
+       "required": "条件付き必須",
+       "input_type": "数値",
+       "options": null,
+       "condition": "予備電線路希望の有無が「有」の場合",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:210-237"
+      }
+     ]
+    },
+    {
+     "title": "3．電源種別",
+     "subsections": [
+      {
+       "title": "（1）-1 新設・増設の電源種別",
+       "fields": [
+        {
+         "id": "2-9",
+         "label": "3.（1）-1 新設・増設する電源種別",
+         "unit": null,
+         "required": "必須",
+         "input_type": "選択",
+         "options": [
+          "蓄電池"
+         ],
+         "condition": null,
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:217-218、tepco-2026-koatu-tikudenti-kisairei.txt:242-244",
+         "note": "v1の対象は系統用蓄電池単独のため、選択肢は主対象の「蓄電池」のみ収録"
+        },
+        {
+         "id": "2-10",
+         "label": "3.（1）-1 特別措置の適用予定",
+         "unit": null,
+         "required": "条件付き必須",
+         "input_type": "選択",
+         "options": [
+          "有（その他負荷「有」）",
+          "有（その他負荷「無」）",
+          "無"
+         ],
+         "condition": "電源種別が「揚水」または「蓄電池」の場合",
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:220-222、tepco-2026-koatu-tikudenti-kisairei.txt:246-251",
+         "hint": "「その他負荷」とは、蓄電池に付随する負荷以外の負荷を指します（様式の注記）。自家消費電力がある場合の扱いは、提出先に確認してください"
+        },
+        {
+         "id": "2-11",
+         "label": "3.（1）-1 早期連系追加対策（充電制限）の適用希望",
+         "unit": null,
+         "required": "条件付き必須",
+         "input_type": "選択",
+         "options": [
+          "希望する",
+          "希望しない"
+         ],
+         "condition": "電源種別が「蓄電池」の場合",
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:224-229、tepco-2026-koatu-tikudenti-kisairei.txt:249-252",
+         "hint": "順潮流側（充電側）の混雑対策です。充電制限に同意すると、系統増強を待たずに早期連系できる代わりに、混雑時に充電が制限されます"
+        },
+        {
+         "id": "2-12",
+         "label": "3.（1）-1 備考欄",
+         "unit": null,
+         "required": "未確認",
+         "input_type": "自由記述",
+         "options": null,
+         "condition": null,
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:231-238"
+        }
+       ]
+      },
+      {
+       "title": "（1）-2 新設・増設の電源種別",
+       "fields": [
+        {
+         "id": "2-13",
+         "label": "3.（1）-2 新設・増設する電源種別",
+         "unit": null,
+         "required": "条件付き必須",
+         "input_type": "選択",
+         "options": [
+          "なし",
+          "蓄電池"
+         ],
+         "condition": "新設・増設する電源種別が複数ある場合",
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:217-218、tepco-2026-koatu-tikudenti-kisairei.txt:243-245",
+         "note": "初期設定は「なし」。電源種別の全選択肢はテキスト化原文から判読できなかったため、v1では主対象の「蓄電池」のみ収録"
+        },
+        {
+         "id": "2-14",
+         "label": "3.（1）-2 特別措置の適用予定",
+         "unit": null,
+         "required": "条件付き必須",
+         "input_type": "選択",
+         "options": [
+          "有（その他負荷「有」）",
+          "有（その他負荷「無」）",
+          "無"
+         ],
+         "condition": "（1）-2の電源種別が「揚水」または「蓄電池」の場合",
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:221-246"
+        },
+        {
+         "id": "2-15",
+         "label": "3.（1）-2 早期連系追加対策（充電制限）の適用希望",
+         "unit": null,
+         "required": "条件付き必須",
+         "input_type": "選択",
+         "options": [
+          "希望する",
+          "希望しない"
+         ],
+         "condition": "（1）-2の電源種別が「蓄電池」の場合",
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:228-249"
+        },
+        {
+         "id": "2-16",
+         "label": "3.（1）-2 備考欄",
+         "unit": null,
+         "required": "未確認",
+         "input_type": "自由記述",
+         "options": null,
+         "condition": null,
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:231-238"
+        }
+       ]
+      },
+      {
+       "title": "（2）-1 既設の電源種別",
+       "fields": [
+        {
+         "id": "2-17",
+         "label": "3.（2）-1 既設電源種別",
+         "unit": null,
+         "required": "条件付き必須",
+         "input_type": "選択",
+         "options": [
+          "なし",
+          "蓄電池"
+         ],
+         "condition": "既設電源がある場合",
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:233-236、tepco-2026-koatu-tikudenti-kisairei.txt:245-272",
+         "note": "初期設定は「なし」。電源種別の全選択肢はテキスト化原文から判読できなかったため、v1では主対象の「蓄電池」のみ収録"
+        },
+        {
+         "id": "2-18",
+         "label": "3.（2）-1 特別措置の適用予定",
+         "unit": null,
+         "required": "条件付き必須",
+         "input_type": "選択",
+         "options": [
+          "有（その他負荷「有」）",
+          "有（その他負荷「無」）",
+          "無"
+         ],
+         "condition": "（2）-1の既設電源種別が「揚水」または「蓄電池」の場合",
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:237-249"
+        },
+        {
+         "id": "2-19",
+         "label": "3.（2）-1 備考欄",
+         "unit": null,
+         "required": "未確認",
+         "input_type": "自由記述",
+         "options": null,
+         "condition": null,
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:238"
+        }
+       ]
+      },
+      {
+       "title": "（2）-2 既設の電源種別",
+       "fields": [
+        {
+         "id": "2-20",
+         "label": "3.（2）-2 既設電源種別",
+         "unit": null,
+         "required": "条件付き必須",
+         "input_type": "選択",
+         "options": [
+          "なし",
+          "蓄電池"
+         ],
+         "condition": "既設電源種別が複数ある場合",
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:233-236、tepco-2026-koatu-tikudenti-kisairei.txt:243-245",
+         "note": "初期設定は「なし」。電源種別の全選択肢はテキスト化原文から判読できなかったため、v1では主対象の「蓄電池」のみ収録"
+        },
+        {
+         "id": "2-21",
+         "label": "3.（2）-2 特別措置の適用予定",
+         "unit": null,
+         "required": "条件付き必須",
+         "input_type": "選択",
+         "options": [
+          "有（その他負荷「有」）",
+          "有（その他負荷「無」）",
+          "無"
+         ],
+         "condition": "（2）-2の既設電源種別が「揚水」または「蓄電池」の場合",
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:237-249"
+        },
+        {
+         "id": "2-22",
+         "label": "3.（2）-2 備考欄",
+         "unit": null,
+         "required": "未確認",
+         "input_type": "自由記述",
+         "options": null,
+         "condition": null,
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:238"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "4．発電設備等の定格出力合計",
+     "subsections": [
+      {
+       "title": "（1）変更前",
+       "fields": [
+        {
+         "id": "2-23",
+         "label": "4.（1）変更前・第1行 電源種別",
+         "unit": null,
+         "required": "未確認",
+         "input_type": "選択",
+         "options": [
+          "なし",
+          "蓄電池"
+         ],
+         "condition": null,
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:255-259",
+         "note": "初期設定は「なし」。電源種別の全選択肢はテキスト化原文から判読できなかったため、v1では主対象の「蓄電池」のみ収録"
+        },
+        {
+         "id": "2-24",
+         "label": "4.（1）変更前・第1行 台数／定格出力・外気温（第1〜第3欄）",
+         "unit": "台／kW／℃",
+         "required": "未確認",
+         "input_type": "数値",
+         "options": null,
+         "condition": null,
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:255-259",
+         "hint": "対象の設備がない行は、空欄のままにします"
+        },
+        {
+         "id": "2-25",
+         "label": "4.（1）変更前・第2行 電源種別",
+         "unit": null,
+         "required": "未確認",
+         "input_type": "選択",
+         "options": [
+          "なし",
+          "蓄電池"
+         ],
+         "condition": null,
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:259-263",
+         "note": "初期設定は「なし」。電源種別の全選択肢はテキスト化原文から判読できなかったため、v1では主対象の「蓄電池」のみ収録"
+        },
+        {
+         "id": "2-26",
+         "label": "4.（1）変更前・第2行 台数／定格出力・外気温（第1〜第3欄）",
+         "unit": "台／kW／℃",
+         "required": "未確認",
+         "input_type": "数値",
+         "options": null,
+         "condition": null,
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:259-263",
+         "hint": "対象の設備がない行は、空欄のままにします"
+        }
+       ]
+      },
+      {
+       "title": "（2）変更後",
+       "fields": [
+        {
+         "id": "2-27",
+         "label": "4.（2）変更後・第1行 電源種別",
+         "unit": null,
+         "required": "必須",
+         "input_type": "選択",
+         "options": [
+          "蓄電池"
+         ],
+         "condition": null,
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:260-308",
+         "note": "様式3の電源種別と同一を選択。v1では主対象の「蓄電池」のみ収録"
+        },
+        {
+         "id": "2-28",
+         "label": "4.（2）変更後・第1行 台数",
+         "unit": "台",
+         "required": "必須",
+         "input_type": "数値",
+         "options": null,
+         "condition": null,
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:260-306",
+         "note": "PCSの台数"
+        },
+        {
+         "id": "2-29",
+         "label": "4.（2）変更後・第1行 定格出力（放電側）",
+         "unit": "kW",
+         "required": "必須",
+         "input_type": "数値",
+         "options": null,
+         "condition": null,
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:260-300",
+         "role": "A",
+         "note": "プラス表記で記載。4．は「発電設備等の定格出力合計」の表であり、蓄電池単独ではこの行の値が放電側の定格出力合計Aとなる",
+         "hint": "放電側はプラス表記で記載します（例: +2000）"
+        },
+        {
+         "id": "2-30",
+         "label": "4.（2）変更後・第1行 外気温（放電側）",
+         "unit": "℃",
+         "required": "未確認",
+         "input_type": "数値",
+         "options": null,
+         "condition": null,
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:260-306",
+         "hint": "外気温で出力が変わる設備（ガスタービン等）のための欄です。蓄電池では通常は空欄でかまいません"
+        },
+        {
+         "id": "2-31",
+         "label": "4.（2）変更後・第1行 定格出力（充電側）",
+         "unit": "kW",
+         "required": "必須",
+         "input_type": "数値",
+         "options": null,
+         "condition": null,
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:260-306",
+         "role": "B",
+         "note": "マイナス表記で記載。蓄電池単独ではこの行の値が充電側の定格出力合計Bとなる",
+         "hint": "充電側はマイナス表記で記載します（例: -1900）。系統から電気を受け取る向きなので、放電側とは逆符号になります"
+        },
+        {
+         "id": "2-32",
+         "label": "4.（2）変更後・第1行 外気温（充電側）",
+         "unit": "℃",
+         "required": "未確認",
+         "input_type": "数値",
+         "options": null,
+         "condition": null,
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:260-306",
+         "hint": "外気温で出力が変わる設備（ガスタービン等）のための欄です。蓄電池では通常は空欄でかまいません"
+        },
+        {
+         "id": "2-33",
+         "label": "4.（2）変更後・第1行 定格出力（第3欄）",
+         "unit": "kW",
+         "required": "未確認",
+         "input_type": "数値",
+         "options": null,
+         "condition": null,
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:260-306",
+         "note": "第3欄の意味は原文から未確認",
+         "hint": "第1〜第3欄は外気温ごとの定格出力の欄です。蓄電池のように外気温で出力が変わらない設備では、第1欄だけでよく、第2・第3欄は空欄にします（蓄電池の容量kWhを書く欄ではありません）"
+        },
+        {
+         "id": "2-34",
+         "label": "4.（2）変更後・第1行 外気温（第3欄）",
+         "unit": "℃",
+         "required": "未確認",
+         "input_type": "数値",
+         "options": null,
+         "condition": null,
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:260-306",
+         "hint": "外気温で出力が変わる設備（ガスタービン等）のための欄です。蓄電池では通常は空欄でかまいません"
+        },
+        {
+         "id": "2-35",
+         "label": "4.（2）変更後・第2行 電源種別",
+         "unit": null,
+         "required": "条件付き必須",
+         "input_type": "選択",
+         "options": [
+          "なし",
+          "蓄電池"
+         ],
+         "condition": "第2の電源種別がある場合",
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:263-307",
+         "note": "初期設定は「なし」。電源種別の全選択肢はテキスト化原文から判読できなかったため、v1では主対象の「蓄電池」のみ収録"
+        },
+        {
+         "id": "2-36",
+         "label": "4.（2）変更後・第2行 台数／定格出力・外気温（第1〜第3欄）",
+         "unit": "台／kW／℃",
+         "required": "条件付き必須",
+         "input_type": "数値",
+         "options": null,
+         "condition": "第2の電源種別がある場合",
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:263-307",
+         "note": "第2の電源種別の定格出力も合計A・Bに含まれるが、本項目は台数・定格出力・外気温をまとめた1項目のため個別のroleは付けない",
+         "hint": "対象の設備がない行は、空欄のままにします"
+        }
+       ]
+      }
+     ],
+     "guide": "新規の申込みでは、（1）変更前は電源種別を「なし」のままにし、数値欄も空欄でかまいません。（2）変更後だけを記入します。増設・変更の申込みでは、変更前に現在の設備、変更後に変更後の設備の姿を記入します。東電の蓄電池単独・新規の記載例では、変更前は「なし」、変更後には「蓄電池・4台・放電側+2,000kW・充電側−1,900kW」と記載されています"
+    },
+    {
+     "title": "5．受電地点における受電電力（送電系統への送電電力）",
+     "subsections": [
+      {
+       "title": "（1）変更前",
+       "fields": [
+        {
+         "id": "2-37",
+         "label": "5.（1）変更前 最大・定格出力／外気温（第1〜第3欄）",
+         "unit": "kW／℃",
+         "required": "未確認",
+         "input_type": "数値",
+         "options": null,
+         "condition": null,
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:267-315"
+        }
+       ]
+      },
+      {
+       "title": "（2）変更後",
+       "fields": [
+        {
+         "id": "2-38",
+         "label": "5.（2）変更後 最大（第1欄）",
+         "unit": "kW",
+         "required": "必須",
+         "input_type": "数値",
+         "options": null,
+         "condition": null,
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:269-317",
+         "role": "C",
+         "note": "最大受電電力。C＝A−Fで自動計算して表示し、手入力させない"
+        },
+        {
+         "id": "2-39",
+         "label": "5.（2）変更後 最大・外気温／定格出力（第2・第3欄）",
+         "unit": "℃／kW",
+         "required": "未確認",
+         "input_type": "数値",
+         "options": null,
+         "condition": null,
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:269-317",
+         "hint": "第2・第3欄は外気温ごとの受電電力の欄です。外気温で出力が変わらない設備では空欄にします"
+        },
+        {
+         "id": "2-40",
+         "label": "5.（2）変更後 最小（第1欄）",
+         "unit": "kW",
+         "required": "必須",
+         "input_type": "数値",
+         "options": null,
+         "condition": null,
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:270-321",
+         "role": "D",
+         "note": "最小受電電力。D＝B−Eで自動計算して表示し、手入力させない"
+        },
+        {
+         "id": "2-41",
+         "label": "5.（2）変更後 最小・外気温／定格出力（第2・第3欄）",
+         "unit": "℃／kW",
+         "required": "未確認",
+         "input_type": "数値",
+         "options": null,
+         "condition": null,
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:270-321",
+         "hint": "第2・第3欄は外気温ごとの受電電力の欄です。外気温で出力が変わらない設備では空欄にします"
+        }
+       ]
+      },
+      {
+       "title": "記載例の計算式に拠らない場合",
+       "fields": [
+        {
+         "id": "2-42",
+         "label": "5.（記載例の計算式に拠らない場合は、考え方や理由を記載）",
+         "unit": null,
+         "required": "条件付き必須",
+         "input_type": "自由記述",
+         "options": null,
+         "condition": "受電電力を記載例の計算式に拠らずに算定した場合",
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:271-322",
+         "hint": "最大・最小の受電電力を、様式の計算式（最大＝放電側の定格出力合計−自家消費電力の最小値、最小＝充電側の定格出力合計−自家消費電力の最大値）とは違う方法で算定した場合に、その考え方や理由を書く欄です。通常は空欄です"
+        }
+       ]
+      }
+     ],
+     "guide": "新規の申込みでは、（1）変更前は空欄でかまいません。（2）変更後の最大・最小だけを記入します（このシミュレーターでは、4．の定格出力合計と6．の自家消費電力から自動計算して表示します）。増設・変更の申込みでは、変更前・変更後の両方を記入します"
+    },
+    {
+     "title": "6．自家消費電力（発電に必要な所内電力を含む）",
+     "fields": [
+      {
+       "id": "2-43",
+       "label": "6. 自家消費電力 最大",
+       "unit": "kW",
+       "required": "必須",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:329-338",
+       "role": "E",
+       "note": "不明の場合は「0」を記載"
+      },
+      {
+       "id": "2-44",
+       "label": "6. 自家消費電力 最大の力率",
+       "unit": "%",
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:330",
+       "hint": "自家消費電力の力率が仕様で分からない場合は、「不明」と入力します（標準様式の注記の扱い）。数値が分かる場合は%の数値を入力します"
+      },
+      {
+       "id": "2-45",
+       "label": "6. 自家消費電力 最小",
+       "unit": "kW",
+       "required": "必須",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:333-338",
+       "role": "F",
+       "note": "不明の場合は「0」を記載"
+      },
+      {
+       "id": "2-46",
+       "label": "6. 自家消費電力 最小の力率",
+       "unit": "%",
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:333",
+       "hint": "自家消費電力の力率が仕様で分からない場合は、「不明」と入力します（標準様式の注記の扱い）。数値が分かる場合は%の数値を入力します"
+      }
+     ]
+    },
+    {
+     "title": "7．サイバーセキュリティ対策",
+     "fields": [
+      {
+       "id": "2-47",
+       "label": "7. サイバーセキュリティ対策を実施します",
+       "unit": null,
+       "required": "必須",
+       "input_type": "選択",
+       "options": [
+        "チェックする"
+       ],
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:340-343",
+       "note": "系統連系技術要件に基づいたサイバーセキュリティ対策を実施することへの同意チェック"
+      },
+      {
+       "id": "2-48",
+       "label": "7. セキュリティ管理責任者",
+       "unit": null,
+       "required": "必須",
+       "input_type": "選択",
+       "options": [
+        "様式1（8）連絡先の記載と同じ",
+        "その他"
+       ],
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:352-358",
+       "note": "出典の選択肢表記では「様式1（8）連絡先の記載と同じ」が2件並ぶため1件に統合した",
+       "hint": "様式1の連絡先窓口の担当者をそのままセキュリティ管理責任者にする場合は、こちらを選びます"
+      },
+      {
+       "id": "2-49",
+       "label": "7. セキュリティ管理責任者「その他」の氏名",
+       "unit": null,
+       "required": "条件付き必須",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": "セキュリティ管理責任者で「その他」を選択した場合",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:348-358"
+      }
+     ]
+    }
+   ],
+   "voltage": "両方"
+  },
+  {
+   "id": "form3-2",
+   "title": "主要設備仕様（直流発電設備等）",
+   "number": "様式3の2",
+   "sections": [
+    {
+     "title": "1．全般",
+     "guide": "号機ごとに「（既設/新設/増設を選択下さい）」。PCS一台ごとの定格出力が異なる場合は複数枚提出します（様式冒頭の指定）",
+     "fields": [
+      {
+       "id": "32-1",
+       "label": "1．（１）原動機の種類（ｶﾞｽｴﾝｼﾞﾝ、風力、太陽光など）",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "note": "記入例: 蓄電池",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:455"
+      },
+      {
+       "id": "32-2",
+       "label": "1．（２）発電機台数（PCSまたは逆変換装置の台数）",
+       "unit": "台",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:456"
+      }
+     ]
+    },
+    {
+     "title": "2．昇圧用変圧器",
+     "guide": "昇圧用変圧器は「メーカーのカタログ等を参照して、全てご記載ください」とされています（様式の注記）",
+     "fields": [
+      {
+       "id": "32-3",
+       "label": "2．（１）定格容量",
+       "unit": "kVA",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:459-460"
+      },
+      {
+       "id": "32-4",
+       "label": "2．（２）定格１次電圧／２次電圧",
+       "unit": "V／kV",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:463"
+      },
+      {
+       "id": "32-5",
+       "label": "2．（３）タップ切替器仕様 タップ数",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:464"
+      },
+      {
+       "id": "32-6",
+       "label": "2．（３）タップ切替器仕様 電圧調整範囲",
+       "unit": "kV",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "note": "タップ電圧の列挙で記載",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:465"
+      },
+      {
+       "id": "32-7",
+       "label": "2．（４）％インピーダンス（変圧器定格容量ベース）",
+       "unit": "%",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:467、508-510"
+      }
+     ]
+    },
+    {
+     "title": "3．直流発電機・逆変換装置",
+     "subsections": [
+      {
+       "title": "直流発電機",
+       "fields": [
+        {
+         "id": "32-8",
+         "label": "3．直流最大出力",
+         "unit": "kW",
+         "required": "未確認",
+         "input_type": "数値",
+         "options": null,
+         "condition": null,
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:470、516"
+        },
+        {
+         "id": "32-9",
+         "label": "3．最高使用電圧",
+         "unit": "V",
+         "required": "未確認",
+         "input_type": "数値",
+         "options": null,
+         "condition": null,
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:472、518"
+        },
+        {
+         "id": "32-10",
+         "label": "3．その他特記事項 ①PCS1台あたりの蓄電池容量",
+         "unit": "kWh",
+         "required": "未確認",
+         "input_type": "数値",
+         "options": null,
+         "condition": null,
+         "note": "式の形で記載。例: 2700ｋWｈ×1＝2700kWｈ（1ユニット）",
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:474-477"
+        },
+        {
+         "id": "32-11",
+         "label": "3．その他特記事項 ②蓄電池容量の合計（蓄電池総容量）",
+         "unit": "kWh",
+         "required": "未確認",
+         "input_type": "数値",
+         "options": null,
+         "condition": null,
+         "note": "式の形で記載。四捨五入せずに記載",
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:477-485"
+        }
+       ]
+      },
+      {
+       "title": "逆変換装置（インバータ）",
+       "fields": [
+        {
+         "id": "32-12",
+         "label": "3．電気方式",
+         "unit": null,
+         "required": "未確認",
+         "input_type": "自由記述",
+         "options": null,
+         "condition": null,
+         "note": "記入例: 三相３線式",
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:528"
+        },
+        {
+         "id": "32-13",
+         "label": "3．定格電圧",
+         "unit": "V",
+         "required": "未確認",
+         "input_type": "数値",
+         "options": null,
+         "condition": null,
+         "note": "許容幅つきで記載する例あり。例: 200（－10～＋12%）",
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:529"
+        },
+        {
+         "id": "32-14",
+         "label": "3．定格出力",
+         "unit": "kW",
+         "required": "未確認",
+         "input_type": "数値",
+         "options": null,
+         "condition": null,
+         "note": "1台当たり。出力制御（制限）をしている場合は制限後の値",
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:530"
+        },
+        {
+         "id": "32-15",
+         "label": "3．力率（定格）",
+         "unit": "%",
+         "required": "未確認",
+         "input_type": "数値",
+         "options": null,
+         "condition": null,
+         "note": "記入例: 85%以上（出力1/8～定格時）",
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:531"
+        },
+        {
+         "id": "32-16",
+         "label": "3．力率（運転可能範囲）",
+         "unit": "%",
+         "required": "未確認",
+         "input_type": "数値",
+         "options": null,
+         "condition": null,
+         "note": "遅れ○%～進み○%の形で記載",
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:533"
+        },
+        {
+         "id": "32-17",
+         "label": "3．運転可能周波数",
+         "unit": "Hz",
+         "required": "未確認",
+         "input_type": "数値",
+         "options": null,
+         "condition": null,
+         "note": "範囲で記載",
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:534"
+        },
+        {
+         "id": "32-18",
+         "label": "3．連続運転可能周波数",
+         "unit": "Hz",
+         "required": "未確認",
+         "input_type": "数値",
+         "options": null,
+         "condition": null,
+         "note": "範囲で記載",
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:535"
+        },
+        {
+         "id": "32-19",
+         "label": "3．周波数低下時の運転継続時間 0.97pu時",
+         "unit": "分",
+         "required": "必須",
+         "input_type": "数値",
+         "options": null,
+         "condition": null,
+         "note": "「メーカーの仕様書を確認して、必ずご記載ください」",
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:536"
+        },
+        {
+         "id": "32-20",
+         "label": "3．周波数低下時の運転継続時間 0.96pu時",
+         "unit": "分",
+         "required": "必須",
+         "input_type": "数値",
+         "options": null,
+         "condition": null,
+         "note": "「メーカーの仕様書を確認して、必ずご記載ください」",
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:537"
+        },
+        {
+         "id": "32-21",
+         "label": "3．並列時許容周波数（上限） 設定可能範囲",
+         "unit": "Hz",
+         "required": "未確認",
+         "input_type": "数値",
+         "options": null,
+         "condition": null,
+         "note": "範囲で記載",
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:539"
+        },
+        {
+         "id": "32-22",
+         "label": "3．並列時許容周波数（上限） 設定値",
+         "unit": "Hz",
+         "required": "未確認",
+         "input_type": "数値",
+         "options": null,
+         "condition": null,
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:541"
+        },
+        {
+         "id": "32-23",
+         "label": "3．自動電圧調整装置（AVR）の有無",
+         "unit": null,
+         "required": "未確認",
+         "input_type": "選択",
+         "options": [
+          "有",
+          "無"
+         ],
+         "condition": null,
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:543"
+        },
+        {
+         "id": "32-24",
+         "label": "3．自動電圧調整装置（AVR）の定数（整定値）",
+         "unit": "V",
+         "required": "条件付き必須",
+         "input_type": "数値",
+         "options": null,
+         "condition": "自動電圧調整装置（AVR）が「有」の場合",
+         "note": "整定値・整定可能範囲・刻みを記載",
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:545-546"
+        },
+        {
+         "id": "32-25",
+         "label": "3．主回路方式",
+         "unit": null,
+         "required": "未確認",
+         "input_type": "選択",
+         "options": null,
+         "condition": null,
+         "note": "様式で「主回路方式を選択下さい」とされています（選択肢の列挙は材料表に明記なし）",
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:548"
+        },
+        {
+         "id": "32-26",
+         "label": "3．出力制御方式",
+         "unit": null,
+         "required": "未確認",
+         "input_type": "選択",
+         "options": null,
+         "condition": null,
+         "note": "様式で「出力制御方式を選択下さい」とされ、最大制御率も記載します（選択肢の列挙は材料表に明記なし）",
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:549-550"
+        },
+        {
+         "id": "32-27",
+         "label": "3．絶縁変圧器",
+         "unit": null,
+         "required": "未確認",
+         "input_type": "選択",
+         "options": [
+          "有",
+          "無"
+         ],
+         "condition": null,
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:552"
+        },
+        {
+         "id": "32-28",
+         "label": "3．絶縁変圧器 （直流分検出レベル）",
+         "unit": "A",
+         "required": "未確認",
+         "input_type": "数値",
+         "options": null,
+         "condition": null,
+         "note": "四国記入例では「『無』の場合は直流分検出レベル（直流分検出リレー整定値）を記載」",
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:553"
+        },
+        {
+         "id": "32-29",
+         "label": "3．通電電流制限値・遮断時間",
+         "unit": "%・ms",
+         "required": "未確認",
+         "input_type": "数値",
+         "options": null,
+         "condition": null,
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:555"
+        },
+        {
+         "id": "32-30",
+         "label": "3．ＦＲＴ要件適用の有無",
+         "unit": null,
+         "required": "未確認",
+         "input_type": "選択",
+         "options": [
+          "有",
+          "無"
+         ],
+         "condition": null,
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:556"
+        },
+        {
+         "id": "32-31",
+         "label": "3．（測定データ）高周波 （電波障害，伝導障害）対策",
+         "unit": null,
+         "required": "未確認",
+         "input_type": "自由記述",
+         "options": null,
+         "condition": null,
+         "note": "四国記入例では対策欄について「（無い場合は空欄）」",
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:557"
+        },
+        {
+         "id": "32-32",
+         "label": "3．高調波電流歪率 総合",
+         "unit": "%",
+         "required": "未確認",
+         "input_type": "数値",
+         "options": null,
+         "condition": null,
+         "note": "記入例: 5.0[%]以下",
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:559"
+        },
+        {
+         "id": "32-33",
+         "label": "3．高調波電流歪率 各次最大（次数・値）",
+         "unit": "%",
+         "required": "未確認",
+         "input_type": "数値",
+         "options": null,
+         "condition": null,
+         "note": "第○次・値で記載。記入例: 3.0[%]以下",
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:560"
+        },
+        {
+         "id": "32-34",
+         "label": "3．その他",
+         "unit": null,
+         "required": "未確認",
+         "input_type": "自由記述",
+         "options": null,
+         "condition": null,
+         "note": "記入例: 力率一定制御",
+         "source": "tepco-2026-koatu-tikudenti-kisairei.txt:561"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "voltage": "両方",
+   "voltage_note": "特高では様式番号の構成が異なります（中部の記載例では設備仕様は様式3の2〜3の4側）。ここでは項目の内容を共通の目安として表示しています"
+  },
+  {
+   "id": "form3-3",
+   "title": "主要設備仕様（直流発電設備仕様）・保護リレー等",
+   "number": "様式3の3",
+   "sections": [
+    {
+     "title": "連系用遮断器・その他機器",
+     "guide": "「製造者、型式、相数、整定範囲についてご記載ください。※PCSや遮断器等の仕様書等を参照ください」（様式冒頭の指定）。四国記入例では「機器の仕様等が未確定（不明）な場合は、分かる範囲で記載してください」とあります",
+     "fields": [
+      {
+       "id": "33-1",
+       "label": "遮断器（ＶＣＢ） 製造者・型式",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:600-603"
+      },
+      {
+       "id": "33-2",
+       "label": "遮断器（ＶＣＢ） 定格容量（電圧）",
+       "unit": "V",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "note": "記入例: 7,200[V]",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:601"
+      },
+      {
+       "id": "33-3",
+       "label": "遮断器（ＶＣＢ） 定格容量（電流）",
+       "unit": "A",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "note": "記入例: 600[A]",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:601"
+      },
+      {
+       "id": "33-4",
+       "label": "遮断器（ＶＣＢ） 遮断容量",
+       "unit": "kA",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "note": "記入例: 12.5k[A]",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:601"
+      },
+      {
+       "id": "33-5",
+       "label": "遮断器（ＶＣＢ） 動作時間",
+       "unit": "ｻｲｸﾙ",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "note": "記入例: 3[ｻｲｸﾙ]",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:601"
+      },
+      {
+       "id": "33-6",
+       "label": "ＶＴ 製造者・型式／定格（電圧比・負担）",
+       "unit": "V・VA",
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:606-608"
+      },
+      {
+       "id": "33-7",
+       "label": "ＣＴ 製造者・型式／定格（電流比・負担・過電流強度・過電流定数）",
+       "unit": "A・VA",
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:610-618"
+      },
+      {
+       "id": "33-8",
+       "label": "ＰＤ 製造者・型式／定格",
+       "unit": "pF",
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "note": "記入例: 250[pF]",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:620"
+      },
+      {
+       "id": "33-9",
+       "label": "ＺＰＤ 定格",
+       "unit": "V",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "note": "記入例: 6,600[V]／7.6[V]",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:620"
+      },
+      {
+       "id": "33-10",
+       "label": "ＺＣＴ 製造者・型式／定格",
+       "unit": "A",
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "note": "記入例: 200/1.5m[A]",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:621"
+      }
+     ]
+    },
+    {
+     "title": "4．保護リレー等（保護リレー諸元）",
+     "guide": "リレーごとに第1系・第2系の行があります。このシミュレーターではリレー種ごとに1項目とし、製造者・型式・相数・整定範囲をまとめて書く形にしています",
+     "fields": [
+      {
+       "id": "33-11",
+       "label": "4．ＯＣＲ－Ｈ 過電流（５１Ｒ）（製造者・型式・相数・整定範囲）",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "note": "製造者・型式・相数・整定範囲を記載します（OVR・UVR・OFR・UFRは型式欄に「（PCS内臓）」と書く例があります）。整定範囲の要素: 電流[A]・瞬時[A]・時限[s]（ﾀｯﾌﾟ値列挙）",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:624-626"
+      },
+      {
+       "id": "33-12",
+       "label": "4．ＤＧＲ 地絡方向（６７ＧＲ）（製造者・型式・相数・整定範囲）",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "note": "製造者・型式・相数・整定範囲を記載します（OVR・UVR・OFR・UFRは型式欄に「（PCS内臓）」と書く例があります）。整定範囲の要素: 電流[A]・電圧[%]・時限[s]",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:627-629"
+      },
+      {
+       "id": "33-13",
+       "label": "4．ＯＶＧＲ 地絡過電圧（６４Ｒ）（製造者・型式・相数・整定範囲）",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "note": "製造者・型式・相数・整定範囲を記載します（OVR・UVR・OFR・UFRは型式欄に「（PCS内臓）」と書く例があります）。整定範囲の要素: 電圧[%]・時限[s]",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:630-632"
+      },
+      {
+       "id": "33-14",
+       "label": "4．ＤＳＲ 方向短絡（６７Ｓ）（製造者・型式・相数・整定範囲）",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "note": "「太陽光・蓄電池は不要」と明記されています。整定範囲の要素: 電流・電圧・時限",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:633-641",
+       "battery_na": true
+      },
+      {
+       "id": "33-15",
+       "label": "4．ＯＶＲ 過電圧（５９Ｒ）（製造者・型式・相数・整定範囲）",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "note": "製造者・型式・相数・整定範囲を記載します（OVR・UVR・OFR・UFRは型式欄に「（PCS内臓）」と書く例があります）。整定範囲の要素: 電圧[V]（記入例: 200V～240V（2Vｽﾃｯﾌﾟ））・時限[s]（0.5-2.0（0.1sｽﾃｯﾌﾟ））",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:643-645"
+      },
+      {
+       "id": "33-16",
+       "label": "4．ＵＶＲ 不足電圧（２７Ｒ）（製造者・型式・相数・整定範囲）",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "note": "製造者・型式・相数・整定範囲を記載します（OVR・UVR・OFR・UFRは型式欄に「（PCS内臓）」と書く例があります）。整定範囲の要素: 電圧[V]（記入例: 160V～200V（2Vｽﾃｯﾌﾟ））・時限[s]",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:647-649"
+      },
+      {
+       "id": "33-17",
+       "label": "4．ＯＦＲ 周波数上昇（９５Ｈ）（製造者・型式・相数・整定範囲）",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "note": "製造者・型式・相数・整定範囲を記載します（OVR・UVR・OFR・UFRは型式欄に「（PCS内臓）」と書く例があります）。整定範囲の要素: 周波数[Hz]（記入例: 50.25-53.0Hz（0.25Hz毎））・時限[s]",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:651-655"
+      },
+      {
+       "id": "33-18",
+       "label": "4．ＵＦＲ 周波数低下（９５Ｌ）（製造者・型式・相数・整定範囲）",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "note": "製造者・型式・相数・整定範囲を記載します（OVR・UVR・OFR・UFRは型式欄に「（PCS内臓）」と書く例があります）。整定範囲の要素: 周波数[Hz]（記入例: 47.0-49.7Hz（0.25Hz毎））・時限[s]",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:657-661"
+      },
+      {
+       "id": "33-19",
+       "label": "4．ＲＰＲ 逆電力（６７Ｐ）（製造者・型式・相数・整定範囲）",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "note": "製造者・型式・相数・整定範囲を記載します（OVR・UVR・OFR・UFRは型式欄に「（PCS内臓）」と書く例があります）。「※逆潮流なしの場合」に使用します。整定範囲の要素: 電力・時限",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:663-670、740"
+      },
+      {
+       "id": "33-20",
+       "label": "4．ＵＰＲ 不足電力（９１Ｌ）（製造者・型式・相数・整定範囲）",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "note": "「太陽光・蓄電池は不要」と明記されています。整定範囲の要素: 電力・時限",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:719、725-730",
+       "battery_na": true
+      },
+      {
+       "id": "33-21",
+       "label": "4．単独運転検出要素（受動: 電圧位相跳躍検出）（製造者・型式・相数・整定範囲）",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "note": "製造者・型式・相数・整定範囲を記載します（OVR・UVR・OFR・UFRは型式欄に「（PCS内臓）」と書く例があります）。整定値[度]（記入例: 0FF、3、6、9、12、15°）・時限[s]（0.5s以内）",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:732-734"
+      },
+      {
+       "id": "33-22",
+       "label": "4．単独運転検出要素（能動: 無効電力変動方式）（製造者・型式・相数・整定範囲）",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "note": "製造者・型式・相数・整定範囲を記載します（OVR・UVR・OFR・UFRは型式欄に「（PCS内臓）」と書く例があります）。整定値（記入例: 0FF、ON 検出周波数±5）・時限[s]（0.5s～1.0s）",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:736-738"
+      }
+     ]
+    },
+    {
+     "title": "付加機能に関する事項",
+     "fields": [
+      {
+       "id": "33-23",
+       "label": "電圧上昇抑制機能",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "選択",
+       "options": [
+        "有",
+        "無"
+       ],
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:742"
+      },
+      {
+       "id": "33-24",
+       "label": "発電機並列時・脱落時の電圧変動抑制機能",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "選択",
+       "options": [
+        "有",
+        "無"
+       ],
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:743"
+      },
+      {
+       "id": "33-25",
+       "label": "自動負荷遮断装置",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "選択",
+       "options": [
+        "有",
+        "無"
+       ],
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:744"
+      },
+      {
+       "id": "33-26",
+       "label": "自動同期検定装置",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "選択",
+       "options": [
+        "有",
+        "無"
+       ],
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:745"
+      },
+      {
+       "id": "33-27",
+       "label": "自動同期検定装置の整定値（電圧／周波数差／位相差／前進時間）",
+       "unit": "%／Hz／度／s",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "note": "記入例: 電圧5[%]、周波数差0.1[Hz]、位相差±1度、前進時間0.05[s]",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:746"
+      },
+      {
+       "id": "33-28",
+       "label": "その他",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:747"
+      }
+     ]
+    }
+   ],
+   "voltage": "両方",
+   "voltage_note": "特高では様式番号の構成が異なります（中部の記載例では設備仕様は様式3の2〜3の4側）。ここでは項目の内容を共通の目安として表示しています"
+  },
+  {
+   "id": "form3-5",
+   "title": "発電設備仕様（逆変換装置）",
+   "number": "様式3の5",
+   "sections": [
+    {
+     "title": "1．全般",
+     "guide": "号機ごとに「（既設/新設/増設を選択下さい）」。PCS一台ごとの定格出力が異なる場合は複数枚提出。各数値はメーカーへ問い合わせて記載し、以下の記載はPCS単体で記載します（様式冒頭の指定）",
+     "fields": [
+      {
+       "id": "35-1",
+       "label": "1．（１）原動機の種類（風力、太陽光など）",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "note": "記入例: 蓄電池",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:845"
+      },
+      {
+       "id": "35-2",
+       "label": "1．（２）台数（逆変換装置またはＰＣＳの台数）",
+       "unit": "台",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:848"
+      }
+     ]
+    },
+    {
+     "title": "2．逆変換装置",
+     "fields": [
+      {
+       "id": "35-3",
+       "label": "2．（１）メーカ･型式",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:853"
+      },
+      {
+       "id": "35-4",
+       "label": "2．（２）電気方式",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "選択",
+       "options": [
+        "三相３線式",
+        "単相３線式",
+        "単相２線式"
+       ],
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:854"
+      },
+      {
+       "id": "35-5",
+       "label": "2．（３）定格容量（放電側）",
+       "unit": "kVA",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:855"
+      },
+      {
+       "id": "35-6",
+       "label": "2．（３）定格容量（充電側）",
+       "unit": "kVA",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "note": "充電側はマイナス表記",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:855"
+      },
+      {
+       "id": "35-7",
+       "label": "2．（４）定格出力（放電側）（合計）",
+       "unit": "kW",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "note": "様式2 4．発電設備等の定格出力合計（放電側）と同一記載箇所。出力制御（制限）時は制限後の値",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:856"
+      },
+      {
+       "id": "35-8",
+       "label": "2．（４）定格出力（充電側）（合計）",
+       "unit": "kW",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "note": "様式2 4．発電設備等の定格出力合計（充電側）と同一記載箇所。出力制御（制限）時は制限後の値",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:856"
+      },
+      {
+       "id": "35-9",
+       "label": "2．（５）出力変化範囲",
+       "unit": "kW",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "note": "範囲で記載。（４）定格出力の値が範囲内に含まれるように記載",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:857、863-865"
+      },
+      {
+       "id": "35-10",
+       "label": "2．（６）定格電圧",
+       "unit": "kV",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:859"
+      },
+      {
+       "id": "35-11",
+       "label": "2．（７）力率（定格）",
+       "unit": "%",
+       "required": "必須",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "note": "「必ずご記載ください」",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:861、866"
+      },
+      {
+       "id": "35-12",
+       "label": "2．（８）力率（運転可能範囲）",
+       "unit": "%",
+       "required": "必須",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "note": "「必ず記載ください」。遅れ○%～進み○%の形で記載",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:862、867"
+      },
+      {
+       "id": "35-13",
+       "label": "2．（９）定格周波数",
+       "unit": "Hz",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:863"
+      },
+      {
+       "id": "35-14",
+       "label": "2．（10）連続運転可能周波数",
+       "unit": "Hz",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "note": "範囲で記載",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:864"
+      },
+      {
+       "id": "35-15",
+       "label": "2．（10）運転可能周波数 ※1",
+       "unit": "Hz",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "note": "※1 逆変換装置を用いた発電設備等でFRT要件非適用の設備は記載不要。範囲で記載",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:864"
+      },
+      {
+       "id": "35-16",
+       "label": "2．（11）周波数低下時の運転継続時間 0.97pu時",
+       "unit": "分",
+       "required": "条件付き必須",
+       "input_type": "数値",
+       "options": null,
+       "condition": "FRT要件非適用の設備は記載不要（※1）。それ以外は0.97pu時／0.96pu時の両方を記載",
+       "note": "「※0.97pu時／0.96pu時、両方記載ください」",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:865、902"
+      },
+      {
+       "id": "35-17",
+       "label": "2．（11）周波数低下時の運転継続時間 0.96pu時",
+       "unit": "分",
+       "required": "条件付き必須",
+       "input_type": "数値",
+       "options": null,
+       "condition": "FRT要件非適用の設備は記載不要（※1）。それ以外は0.97pu時／0.96pu時の両方を記載",
+       "note": "「※0.97pu時／0.96pu時、両方記載ください」",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:867"
+      },
+      {
+       "id": "35-18",
+       "label": "2．（12）並列時許容周波数（上限） 設定可能範囲",
+       "unit": "Hz",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "note": "範囲で記載",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:869"
+      },
+      {
+       "id": "35-19",
+       "label": "2．（12）並列時許容周波数（上限） 設定値",
+       "unit": "Hz",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:870"
+      },
+      {
+       "id": "35-20",
+       "label": "2．（13）電圧調整機能",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "選択",
+       "options": null,
+       "condition": null,
+       "note": "様式で「電圧調整機能を選択下さい」とされ、種類を記載します（選択肢の列挙は材料表に明記なし）",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:872、904"
+      },
+      {
+       "id": "35-21",
+       "label": "2．（14）自動同期検定機能（自励式の場合）",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "選択",
+       "options": [
+        "有",
+        "無"
+       ],
+       "condition": "自励式の場合（該当する場合、有無を選択下さい）",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:873"
+      },
+      {
+       "id": "35-22",
+       "label": "2．（15）系統並解列箇所",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "note": "記入例: 添付 様式５の４ 参照",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:874"
+      },
+      {
+       "id": "35-23",
+       "label": "2．（16）通電電流制限値・遮断時間",
+       "unit": "%・ms",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "note": "記入例: 150[%]・100[ms]",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:875"
+      },
+      {
+       "id": "35-24",
+       "label": "2．（17）主回路方式",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "選択",
+       "options": [
+        "自励式（電圧形）",
+        "自励式（電流形）",
+        "他励式"
+       ],
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:876"
+      },
+      {
+       "id": "35-25",
+       "label": "2．（18）出力制御方式",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "選択",
+       "options": null,
+       "condition": null,
+       "note": "様式で「出力制御方式を選択下さい」とされています（選択肢の列挙は材料表に明記なし）",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:879"
+      },
+      {
+       "id": "35-26",
+       "label": "2．（19）事故時運転継続（ＦＲＴ）要件適用の有無",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "選択",
+       "options": [
+        "有",
+        "無"
+       ],
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:880"
+      },
+      {
+       "id": "35-27",
+       "label": "2．（20）高調波電流歪率 総合",
+       "unit": "%",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:910"
+      },
+      {
+       "id": "35-28",
+       "label": "2．（20）高調波電流歪率 各次最大（次数・値）",
+       "unit": "%",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "note": "第○次の値で記載",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:911"
+      },
+      {
+       "id": "35-29",
+       "label": "2．（21）発電機の出力特性（風力の場合）",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "note": "風力の場合のみ（記入例: 添付 様式５の９～１０ 参照）。蓄電池は対象外",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:912",
+       "battery_na": true
+      },
+      {
+       "id": "35-30",
+       "label": "2．（22）出力変動対策の方法（風力の場合）",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "note": "風力の場合のみ。蓄電池は対象外",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:913",
+       "battery_na": true
+      },
+      {
+       "id": "35-31",
+       "label": "2．（23）蓄電池設置（出力変動対策）の有無（風力の場合）",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "選択",
+       "options": [
+        "有",
+        "無"
+       ],
+       "condition": null,
+       "note": "「蓄電池は不要」と明記（風力の出力変動対策としての蓄電池の欄）",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:914-915",
+       "battery_na": true
+      },
+      {
+       "id": "35-32",
+       "label": "2．（24）ウィンドファームコントローラーの有無（風力の場合）",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "選択",
+       "options": [
+        "有",
+        "無"
+       ],
+       "condition": null,
+       "note": "風力の場合のみ（該当する場合、有無を選択下さい）。蓄電池は対象外",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:916",
+       "battery_na": true
+      },
+      {
+       "id": "35-33",
+       "label": "2．（25）蓄電容量 出力",
+       "unit": "kW",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "note": "様式3（逆変換装置）（4）定格出力と同値で記載",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:917、985"
+      },
+      {
+       "id": "35-34",
+       "label": "2．（25）蓄電容量 時間",
+       "unit": "h",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "note": "定格出力時の出力可能時間",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:917、985"
+      }
+     ]
+    }
+   ],
+   "voltage": "高圧"
+  },
+  {
+   "id": "form3-5t",
+   "title": "保護リレー整定値一覧表",
+   "number": "様式3の5（特高）",
+   "voltage": "特高",
+   "sections": [
+    {
+     "title": "保護リレー整定値一覧表（代表1リレー分）",
+     "guide": "リレーごとに同じ欄を用意します。このシミュレーターでは代表1リレー分です。様式全体の注記として『判る範囲で記載（空欄でもよい）』『接続検討申込時には記載困難な場合、協議させていただきます』とされています",
+     "fields": [
+      {
+       "id": "35t-1",
+       "label": "保護リレーの種別",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "選択",
+       "options": [
+        "過電流（51）",
+        "地絡過電流（51）",
+        "不足電圧（27）",
+        "地絡過電圧（64）",
+        "過電圧（59）",
+        "周波数上昇（95H）",
+        "周波数低下（95L）"
+       ],
+       "condition": null,
+       "note": "系統連系規程で定める必要な保護リレーについて記載。事故区分（構内事故・系統事故・発電機事故・単独運転防止考慮）ごとに列挙します",
+       "source": "chuden-2026-tokko-kisairei.txt:898-958、964"
+      },
+      {
+       "id": "35t-2",
+       "label": "リレーDevNo.",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "note": "様式５の４・様式５の９の内容と整合をとって記載",
+       "source": "chuden-2026-tokko-kisairei.txt:891、965"
+      },
+      {
+       "id": "35t-3",
+       "label": "設置相数",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "source": "chuden-2026-tokko-kisairei.txt:891"
+      },
+      {
+       "id": "35t-4",
+       "label": "遮断箇所（CBNo.）",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "note": "様式５の４・様式５の９と整合をとって記載",
+       "source": "chuden-2026-tokko-kisairei.txt:891、965"
+      },
+      {
+       "id": "35t-5",
+       "label": "リレー製造者・型式",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "source": "chuden-2026-tokko-kisairei.txt:892"
+      },
+      {
+       "id": "35t-6",
+       "label": "整定範囲（時限含む）",
+       "unit": "A／V／Hz／s",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "note": "リレー種別による。範囲＋stepで記載",
+       "source": "chuden-2026-tokko-kisairei.txt:892-895"
+      },
+      {
+       "id": "35t-7",
+       "label": "CT比",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "note": "様式５の４と整合をとって記載。記入例: 200/5",
+       "source": "chuden-2026-tokko-kisairei.txt:893、966"
+      },
+      {
+       "id": "35t-8",
+       "label": "VT比",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "note": "様式５の４と整合をとって記載。記入例: 66k/110",
+       "source": "chuden-2026-tokko-kisairei.txt:893、966"
+      },
+      {
+       "id": "35t-9",
+       "label": "申請整定値",
+       "unit": "A／V／Hz／s",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "source": "chuden-2026-tokko-kisairei.txt:894"
+      },
+      {
+       "id": "35t-10",
+       "label": "備考",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "source": "chuden-2026-tokko-kisairei.txt:894"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "form4",
+   "title": "負荷および受電設備",
+   "number": "様式4の1",
+   "sections": [
+    {
+     "title": "1．負荷",
+     "fields": [
+      {
+       "id": "4-1",
+       "label": "１．（１）合計容量",
+       "unit": "kW",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "note": "様式２ ６.自家消費電力 最大と同一数値で記載",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:972、978"
+      },
+      {
+       "id": "4-2",
+       "label": "１．（２）総合負荷力率",
+       "unit": "%",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:974"
+      }
+     ]
+    },
+    {
+     "title": "2．受電用変圧器",
+     "fields": [
+      {
+       "id": "4-3",
+       "label": "２．（１）定格容量",
+       "unit": "kVA",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:980"
+      },
+      {
+       "id": "4-4",
+       "label": "２．（２）定格１次電圧／２次電圧",
+       "unit": "kV／V",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:981"
+      },
+      {
+       "id": "4-5",
+       "label": "２．（３）タップ切替器仕様 タップ数",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:982"
+      },
+      {
+       "id": "4-6",
+       "label": "２．（３）タップ切替器仕様 電圧調整範囲",
+       "unit": "kV",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "note": "タップ電圧の列挙で記載",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:983"
+      },
+      {
+       "id": "4-7",
+       "label": "２．（３）制御方式",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "選択",
+       "options": null,
+       "condition": null,
+       "note": "様式で「制御方式を選択下さい」とされています（選択肢の列挙は材料表に明記なし）",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:985"
+      },
+      {
+       "id": "4-8",
+       "label": "２．（４）％インピーダンス（変圧器定格容量ベース）",
+       "unit": "%",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:986"
+      },
+      {
+       "id": "4-9",
+       "label": "２．（５）台数",
+       "unit": "台",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:987"
+      }
+     ]
+    },
+    {
+     "title": "3．調相設備",
+     "fields": [
+      {
+       "id": "4-10",
+       "label": "３．（１）調相設備 種類",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": "１．（２）総合負荷力率に調相設備を含む場合は不要",
+       "note": "記入例: なし",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:989、994"
+      },
+      {
+       "id": "4-11",
+       "label": "３．（２）電圧別容量（高圧／低圧）",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": "１．（２）総合負荷力率に調相設備を含む場合は不要",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:990-992"
+      },
+      {
+       "id": "4-12",
+       "label": "３．（３）合計容量",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": "１．（２）総合負荷力率に調相設備を含む場合は不要",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:991"
+      },
+      {
+       "id": "4-13",
+       "label": "３．（４）自動力率制御装置の有無",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "選択",
+       "options": [
+        "有",
+        "無"
+       ],
+       "condition": "１．（２）総合負荷力率に調相設備を含む場合は不要",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:993"
+      }
+     ]
+    },
+    {
+     "title": "4．高調波・5．電圧フリッカ・6．特記事項",
+     "fields": [
+      {
+       "id": "4-14",
+       "label": "４．高調波発生機器",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "選択",
+       "options": [
+        "有",
+        "無"
+       ],
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:996"
+      },
+      {
+       "id": "4-15",
+       "label": "５．電圧フリッカ発生源",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "選択",
+       "options": [
+        "有",
+        "無"
+       ],
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:998"
+      },
+      {
+       "id": "4-16",
+       "label": "５．電圧フリッカ対策",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "選択",
+       "options": [
+        "有",
+        "無"
+       ],
+       "condition": null,
+       "note": "対策「有」の場合は資料を添付",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:998、1009"
+      },
+      {
+       "id": "4-17",
+       "label": "５．対策設備の概要",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:999"
+      },
+      {
+       "id": "4-18",
+       "label": "６．特記事項",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:1003"
+      },
+      {
+       "id": "4-19",
+       "label": "様式4別紙 高調波流出電流計算書（その1）（その2）添付の有無",
+       "unit": null,
+       "required": "条件付き必須",
+       "input_type": "選択",
+       "options": [
+        "有",
+        "無"
+       ],
+       "condition": "４．高調波発生機器が「有」の場合（必ず添付）",
+       "note": "「高調波抑制対策技術指針（JEAG9702）」の計算書。東電では計算書の中身（項目・セル）は未確認のため、このシミュレーターでは添付の有無だけを扱います",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:1023-1037"
+      }
+     ]
+    }
+   ],
+   "voltage": "高圧"
+  },
+  {
+   "id": "form4-1t",
+   "title": "変圧器および線路",
+   "number": "様式4の1（特高）",
+   "voltage": "特高",
+   "sections": [
+    {
+     "title": "１．連系用変圧器",
+     "guide": "２．その他の変圧器も同構成です（このシミュレーターでは１．連系用変圧器の項目セットを代表として用意しています）。様式４の１には「接続検討申込時には記載困難な場合、協議させていただきます」の注記があります",
+     "fields": [
+      {
+       "id": "41t-1",
+       "label": "（１）メーカ･型式",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "source": "chuden-2026-tokko-kisairei.txt:989、1013"
+      },
+      {
+       "id": "41t-2",
+       "label": "（２）名称（変圧器番号）",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "note": "様式５の４に記載の対象変圧器の番号を記載。記入例: TR1",
+       "source": "chuden-2026-tokko-kisairei.txt:989、1007"
+      },
+      {
+       "id": "41t-3",
+       "label": "（３）定格容量（１次／２次／３次）",
+       "unit": "kVA",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "source": "chuden-2026-tokko-kisairei.txt:990、1014"
+      },
+      {
+       "id": "41t-4",
+       "label": "（４）定格電圧（１次／２次／３次）",
+       "unit": "kV",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "source": "chuden-2026-tokko-kisairei.txt:991、1015"
+      },
+      {
+       "id": "41t-5",
+       "label": "（５）結線方法",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "note": "記入例: 高圧側 デルタ/低圧側 スター",
+       "source": "chuden-2026-tokko-kisairei.txt:992、1016"
+      },
+      {
+       "id": "41t-6",
+       "label": "（６）タップ切換器 無電圧ﾀｯﾌﾟ切換（有無／タップ数／タップ電圧）",
+       "unit": "kV",
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "source": "chuden-2026-tokko-kisairei.txt:993-995、1017-1019"
+      },
+      {
+       "id": "41t-7",
+       "label": "（６）タップ切換器 負荷時ﾀｯﾌﾟ切換（有無／タップ数／電圧調整範囲）",
+       "unit": "kV",
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "source": "chuden-2026-tokko-kisairei.txt:996-998、1020-1022"
+      },
+      {
+       "id": "41t-8",
+       "label": "（７）％インピーダンス（基準容量／Xps・Xst・Xtp）",
+       "unit": "kVA・%",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "source": "chuden-2026-tokko-kisairei.txt:999-1000、1023"
+      },
+      {
+       "id": "41t-9",
+       "label": "（８）中性点接地方式（電力系統側中性点）",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "note": "記入例: 非接地",
+       "source": "chuden-2026-tokko-kisairei.txt:1001"
+      },
+      {
+       "id": "41t-10",
+       "label": "（９）台数",
+       "unit": "台",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "source": "chuden-2026-tokko-kisairei.txt:1002、1024"
+      },
+      {
+       "id": "41t-11",
+       "label": "（10）昇圧対象発電設備",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": "昇圧変圧器の場合のみ",
+       "source": "chuden-2026-tokko-kisairei.txt:1003、1025"
+      },
+      {
+       "id": "41t-12",
+       "label": "（11）励磁特性曲線",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "note": "図面添付への参照（添付 様式５の１８ 参照）",
+       "source": "chuden-2026-tokko-kisairei.txt:1006"
+      }
+     ]
+    },
+    {
+     "title": "３．線路",
+     "fields": [
+      {
+       "id": "41t-13",
+       "label": "３．（１）線路 インピーダンス",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": "発電設備から連系点までの線路こう長が長い場合にご記載ください",
+       "note": "図面添付への参照（添付 様式５の１１ 参照）",
+       "source": "chuden-2026-tokko-kisairei.txt:1038、1040"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "form4-2t",
+   "title": "受電設備および負荷設備",
+   "number": "様式4の2（特高）",
+   "voltage": "特高",
+   "sections": [
+    {
+     "title": "1．受電設備",
+     "fields": [
+      {
+       "id": "42t-1",
+       "label": "１．（１）受電設備 絶縁方式",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "note": "記入例: ガス絶縁",
+       "source": "chuden-2026-tokko-kisairei.txt:1048-1049"
+      }
+     ]
+    },
+    {
+     "title": "2．連系用遮断器",
+     "fields": [
+      {
+       "id": "42t-2",
+       "label": "２．（１）連系用遮断器 メーカ･型式",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "source": "chuden-2026-tokko-kisairei.txt:1053"
+      },
+      {
+       "id": "42t-3",
+       "label": "２．（２）定格電圧",
+       "unit": "kV",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "source": "chuden-2026-tokko-kisairei.txt:1054"
+      },
+      {
+       "id": "42t-4",
+       "label": "２．（３）定格電流",
+       "unit": "A",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "source": "chuden-2026-tokko-kisairei.txt:1055"
+      },
+      {
+       "id": "42t-5",
+       "label": "２．（４）定格遮断電流",
+       "unit": "kA",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "source": "chuden-2026-tokko-kisairei.txt:1056"
+      },
+      {
+       "id": "42t-6",
+       "label": "２．（５）定格遮断時間",
+       "unit": "ｻｲｸﾙ",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "source": "chuden-2026-tokko-kisairei.txt:1057"
+      }
+     ]
+    },
+    {
+     "title": "3．調相設備",
+     "fields": [
+      {
+       "id": "42t-7",
+       "label": "３．（１）調相設備 種類",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": "様式２の自家消費電力の力率に調相設備を含む場合は不要",
+       "source": "chuden-2026-tokko-kisairei.txt:1060、1066"
+      },
+      {
+       "id": "42t-8",
+       "label": "３．（２）電圧別容量（特別高圧／高圧／低圧）",
+       "unit": "kvar",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": "様式２の自家消費電力の力率に調相設備を含む場合は不要",
+       "note": "電圧・容量・台数で記載",
+       "source": "chuden-2026-tokko-kisairei.txt:1061-1063"
+      },
+      {
+       "id": "42t-9",
+       "label": "３．（３）合計容量",
+       "unit": "kvar",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": "様式２の自家消費電力の力率に調相設備を含む場合は不要",
+       "source": "chuden-2026-tokko-kisairei.txt:1064"
+      },
+      {
+       "id": "42t-10",
+       "label": "３．（４）自動力率制御装置の有無",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "選択",
+       "options": [
+        "有",
+        "無"
+       ],
+       "condition": "様式２の自家消費電力の力率に調相設備を含む場合は不要",
+       "source": "chuden-2026-tokko-kisairei.txt:1065"
+      }
+     ]
+    },
+    {
+     "title": "4．高調波・5．電圧フリッカ・6．不平衡負荷・7．特記事項",
+     "fields": [
+      {
+       "id": "42t-11",
+       "label": "４．高調波発生機器",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "選択",
+       "options": [
+        "有",
+        "無"
+       ],
+       "condition": null,
+       "note": "「有」の場合は別紙「高調波流出電流計算書」を提出",
+       "source": "chuden-2026-tokko-kisairei.txt:1068、1070"
+      },
+      {
+       "id": "42t-12",
+       "label": "５．電圧フリッカ発生源",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "選択",
+       "options": [
+        "有",
+        "無"
+       ],
+       "condition": null,
+       "source": "chuden-2026-tokko-kisairei.txt:1072"
+      },
+      {
+       "id": "42t-13",
+       "label": "５．電圧フリッカの発生源と対策設備の概要",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "note": "電圧フリッカ対策検討資料を添付",
+       "source": "chuden-2026-tokko-kisairei.txt:1073、1077"
+      },
+      {
+       "id": "42t-14",
+       "label": "６．不平衡負荷",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "選択",
+       "options": [
+        "有",
+        "無"
+       ],
+       "condition": null,
+       "source": "chuden-2026-tokko-kisairei.txt:1079"
+      },
+      {
+       "id": "42t-15",
+       "label": "６．不平衡負荷の概要",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "source": "chuden-2026-tokko-kisairei.txt:1080"
+      },
+      {
+       "id": "42t-16",
+       "label": "７．特記事項",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "source": "chuden-2026-tokko-kisairei.txt:1084"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "form4-3t",
+   "title": "監視制御",
+   "number": "様式4の3（特高）",
+   "voltage": "特高",
+   "sections": [
+    {
+     "title": "1．通信形態",
+     "fields": [
+      {
+       "id": "43t-1",
+       "label": "１．通信形態 保安通信用電話 通信回線形態",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "note": "記入例: メタル通信ケーブル",
+       "source": "chuden-2026-tokko-kisairei.txt:1169-1170"
+      },
+      {
+       "id": "43t-2",
+       "label": "１．通信形態 保安通信用電話 設置場所",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "note": "記入例: 発電設備等設置地点",
+       "source": "chuden-2026-tokko-kisairei.txt:1171"
+      },
+      {
+       "id": "43t-3",
+       "label": "１．通信形態 情報伝送装置 装置の種類",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "note": "記入例: ＣＤＴ方式",
+       "source": "chuden-2026-tokko-kisairei.txt:1173"
+      },
+      {
+       "id": "43t-4",
+       "label": "１．通信形態 情報伝送装置 設置場所",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "source": "chuden-2026-tokko-kisairei.txt:1174"
+      }
+     ]
+    },
+    {
+     "title": "2．監視制御方式",
+     "fields": [
+      {
+       "id": "43t-5",
+       "label": "２．監視制御方式",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "選択",
+       "options": null,
+       "condition": null,
+       "note": "記入例: 随時監視制御方式。区分例: 常時監視制御／遠方常時監視制御／随時監視制御（選択肢の列挙は材料表に明記なし）",
+       "source": "chuden-2026-tokko-kisairei.txt:1178-1188"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "form5",
+   "title": "添付図面類",
+   "number": "様式5",
+   "sections": [
+    {
+     "title": "添付図面類チェックリスト",
+     "guide": "蓄電池では様式5の3〜5の8が必要です。用紙サイズは日本産業規格Ａ３サイズまたはＡ４サイズです",
+     "fields": [
+      {
+       "id": "5-1",
+       "label": "様式5の3 設備運用方法-発電機運転パターン、受電地点における受電電力パターン-",
+       "unit": null,
+       "required": "必須",
+       "input_type": "選択",
+       "options": [
+        "添付する",
+        "準備中"
+       ],
+       "condition": null,
+       "note": "時季（通年を代表で記入）／時刻0〜24時ごとに稼働・停止×放電・充電の受電電力[kW]／蓄電設備稼働日・停止日の受電電力パターン図。パターンの最大・最小は様式2 5．の最大・最小と同値。表では最小値のマイナスを取って正の数で記載",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:1095-1150"
+      },
+      {
+       "id": "5-2",
+       "label": "様式5の4 単線結線図",
+       "unit": null,
+       "required": "必須",
+       "input_type": "選択",
+       "options": [
+        "添付する",
+        "準備中"
+       ],
+       "condition": null,
+       "note": "連系用変圧器（昇圧用・受電用変圧器）などの単線結線図を文字化けのないように添付し、系統解列箇所を明示。VCTは1つ、計量器は2つで記載。商用電源周波数は「6.6kV 50Hz」の形で記載。PCS台数・定格出力を図中に記載",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:1203-1225"
+      },
+      {
+       "id": "5-3",
+       "label": "様式5の5 設備配置関連-主要設備レイアウト図-",
+       "unit": null,
+       "required": "必須",
+       "input_type": "選択",
+       "options": [
+        "添付する",
+        "準備中"
+       ],
+       "condition": null,
+       "note": "計量器、VCT、通信端末、受変電設備等の設置場所がわかる図面、装柱図、キュービクル等の図面",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:1261-1265"
+      },
+      {
+       "id": "5-4",
+       "label": "様式5の6 設備配置関連-敷地平面図-",
+       "unit": null,
+       "required": "必須",
+       "input_type": "選択",
+       "options": [
+        "添付する",
+        "準備中"
+       ],
+       "condition": null,
+       "note": "様式1（3）の住所を記載。次の6つの情報が分かる地図を必ず添付: ①需要場所（発電設備を含めた敷地）、②接道（公道）、③発電設備の設置場所、④連系柱（東電柱）の位置、⑤構内受電柱（引込柱）、⑥受電設備（キュービクル）。需要場所は進入路を含めて接道（公道）に面するように記載（道路と接していない場合は接続検討を受け付けることができない）",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:1300-1317"
+      },
+      {
+       "id": "5-5",
+       "label": "様式5の7 発電場所周辺地図",
+       "unit": null,
+       "required": "必須",
+       "input_type": "選択",
+       "options": [
+        "添付する",
+        "準備中"
+       ],
+       "condition": null,
+       "note": "周辺の建物名が明記されている地図を添付し、様式5の6で記載した発電設備の場所が分かるよう印をつける",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:1330-1337"
+      },
+      {
+       "id": "5-6",
+       "label": "様式5の8 工事工程表",
+       "unit": null,
+       "required": "必須",
+       "input_type": "選択",
+       "options": [
+        "添付する",
+        "準備中"
+       ],
+       "condition": null,
+       "note": "仮の希望日で可。様式2 1．希望時期のアクセス設備の運用開始希望日、発電設備等の連系開始希望日（試運転）を明記。申込書記載日より未来日を記載",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:1351-1356"
+      },
+      {
+       "id": "5-7",
+       "label": "様式5の1 発電機制御系ブロック図-励磁系-",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "選択",
+       "options": [
+        "添付する",
+        "準備中"
+       ],
+       "condition": null,
+       "note": "「太陽光・蓄電池は不要」と明記されています。主発電機系伝達関数ブロック図－励磁系－",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:1045-1055",
+       "battery_na": true
+      },
+      {
+       "id": "5-8",
+       "label": "様式5の2 発電機制御系ブロック図-ガバナ系-",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "選択",
+       "options": [
+        "添付する",
+        "準備中"
+       ],
+       "condition": null,
+       "note": "「太陽光・蓄電池は不要」と明記されています。発電機制御系伝達関数ブロック図－ガバナ系－",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:1075-1082",
+       "battery_na": true
+      },
+      {
+       "id": "5-9",
+       "label": "様式5の9 風力発電の出力特性-出力変化速度-",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "選択",
+       "options": [
+        "添付する",
+        "準備中"
+       ],
+       "condition": null,
+       "note": "「太陽光・蓄電池は不要」と明記されています",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:1382-1392",
+       "battery_na": true
+      },
+      {
+       "id": "5-10",
+       "label": "様式5の10 風力発電の出力特性-カットイン/カットアウト特性-",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "選択",
+       "options": [
+        "添付する",
+        "準備中"
+       ],
+       "condition": null,
+       "note": "「太陽光・蓄電池は不要」と明記されています",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:1408-1418",
+       "battery_na": true
+      },
+      {
+       "id": "5-11",
+       "label": "様式5の11 風力発電の出力変動対策の方法",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "選択",
+       "options": [
+        "添付する",
+        "準備中"
+       ],
+       "condition": null,
+       "note": "「太陽光・蓄電池は不要」と明記されています",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:1433-1443",
+       "battery_na": true
+      },
+      {
+       "id": "5-12",
+       "label": "様式5の12 火力等の周波数調整機能の仕様・性能-出力低下防止機能特性-",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "選択",
+       "options": [
+        "添付する",
+        "準備中"
+       ],
+       "condition": null,
+       "note": "「太陽光・蓄電池は不要」と明記されています",
+       "source": "tepco-2026-koatu-tikudenti-kisairei.txt:1459-1469",
+       "battery_na": true
+      }
+     ]
+    }
+   ],
+   "voltage": "高圧"
+  },
+  {
+   "id": "form5t",
+   "title": "添付図面類",
+   "number": "様式5（特高）",
+   "voltage": "特高",
+   "sections": [
+    {
+     "title": "添付図面類チェックリスト（特高）",
+     "guide": "中部電力PGの特高記載例で確認した範囲です。各図面の要否は、様式側の指示文と「太陽光・蓄電池は不要」の明記の有無で判定しています",
+     "fields": [
+      {
+       "id": "5t-1",
+       "label": "様式5の4 単線結線図",
+       "unit": null,
+       "required": "必須",
+       "input_type": "選択",
+       "options": [
+        "添付する",
+        "準備中"
+       ],
+       "condition": null,
+       "note": "高圧版の様式5の4 単線結線図に対応します。リレーDevNo.・遮断箇所（CB№）は様式３の５・様式５の９と整合をとります",
+       "source": "chuden-2026-tokko-kisairei.txt:1233、1359"
+      },
+      {
+       "id": "5t-2",
+       "label": "様式5の5 設備運用方法",
+       "unit": null,
+       "required": "必須",
+       "input_type": "選択",
+       "options": [
+        "添付する",
+        "準備中"
+       ],
+       "condition": null,
+       "note": "様式の冒頭に「接続検討時に記載いただきたい項目」と明記されています。受電電力（電力系統に流入する電力）の運転パターンを記載し、時間毎で想定しうる最大値を設定します。高圧の様式5の3に対応",
+       "source": "chuden-2026-tokko-kisairei.txt:1364-1366"
+      },
+      {
+       "id": "5t-3",
+       "label": "様式5の6 設備配置関連－主要設備レイアウト図－",
+       "unit": null,
+       "required": "必須",
+       "input_type": "選択",
+       "options": [
+        "添付する",
+        "準備中"
+       ],
+       "condition": null,
+       "note": "高圧版の様式5の5 設備配置関連-主要設備レイアウト図-に対応します",
+       "source": "chuden-2026-tokko-kisairei.txt:1514-1516"
+      },
+      {
+       "id": "5t-4",
+       "label": "様式5の7 設備配置関連－敷地平面図－",
+       "unit": null,
+       "required": "必須",
+       "input_type": "選択",
+       "options": [
+        "添付する",
+        "準備中"
+       ],
+       "condition": null,
+       "note": "高圧版の様式5の6 設備配置関連-敷地平面図-に対応します",
+       "source": "chuden-2026-tokko-kisairei.txt:1582-1584"
+      },
+      {
+       "id": "5t-5",
+       "label": "様式5の8 発電場所周辺地図",
+       "unit": null,
+       "required": "必須",
+       "input_type": "選択",
+       "options": [
+        "添付する",
+        "準備中"
+       ],
+       "condition": null,
+       "note": "高圧版の様式5の7 発電場所周辺地図に対応します。受電地点、受電設備、太陽光パネル又は蓄電池の設置場所を記載",
+       "source": "chuden-2026-tokko-kisairei.txt:1600-1603"
+      },
+      {
+       "id": "5t-6",
+       "label": "様式5の9 保護リレーブロック図",
+       "unit": null,
+       "required": "必須",
+       "input_type": "選択",
+       "options": [
+        "添付する",
+        "準備中"
+       ],
+       "condition": null,
+       "note": "様式3の5（保護リレー整定値一覧表）の注記で「保護リレーブロック図を様式5の9に示す」とされています。高圧にはない特高の図面です",
+       "source": "chuden-2026-tokko-kisairei.txt:1620、1671"
+      },
+      {
+       "id": "5t-7",
+       "label": "様式5の11 線路インピーダンス関係",
+       "unit": null,
+       "required": "条件付き必須",
+       "input_type": "選択",
+       "options": [
+        "添付する",
+        "準備中"
+       ],
+       "condition": "様式4の1 3．線路の記載条件（発電設備から連系点までの線路こう長が長い場合）に該当する場合",
+       "note": "発電所構内の電線路、変圧器のインピーダンス等を記載します（インピーダンスマップ）。様式4の1 3．（1）線路インピーダンスの参照先です",
+       "source": "chuden-2026-tokko-kisairei.txt:1038、1723"
+      },
+      {
+       "id": "5t-8",
+       "label": "様式5の18 励磁特性曲線関係",
+       "unit": null,
+       "required": "必須",
+       "input_type": "選択",
+       "options": [
+        "添付する",
+        "準備中"
+       ],
+       "condition": null,
+       "note": "変圧器の励磁特性曲線および代表点の数値を記載します。「接続検討申込時には記載困難な場合、協議させていただきます」の注記があります。様式4の1（11）励磁特性曲線の参照先です。高圧にはない特高の図面です",
+       "source": "chuden-2026-tokko-kisairei.txt:1006、1948"
+      },
+      {
+       "id": "5t-9",
+       "label": "様式5の10 制御電源回路図",
+       "unit": "",
+       "input_type": "選択",
+       "options": [
+        "添付する",
+        "準備中"
+       ],
+       "required": "未確認",
+       "condition": "",
+       "note": "中部の特高様式に存在しますが、「蓄電池は不要」の明記も蓄電池向けの指示もないため、要否は提出先に確認してください",
+       "source": "中部電力PG 特高記載例（様式AK1特高-202611） chuden-2026-tokko-kisairei.txt:1677"
+      },
+      {
+       "id": "5t-10",
+       "label": "様式5の12 工事工程表",
+       "unit": "",
+       "input_type": "選択",
+       "options": [
+        "添付する",
+        "準備中"
+       ],
+       "required": "必須",
+       "condition": "",
+       "note": "発電設備運転開始までの工事工程を記載し、工程表内にアクセス設備の運用開始、発電設備等の連系開始日（試運転）を明記します。高圧の様式5の8に対応",
+       "source": "中部電力PG 特高記載例（様式AK1特高-202611） chuden-2026-tokko-kisairei.txt:1777"
+      },
+      {
+       "id": "5t-11",
+       "label": "様式5の1 発電機制御系ブロック図-励磁系-",
+       "unit": "",
+       "input_type": "選択",
+       "options": [
+        "添付する",
+        "準備中"
+       ],
+       "required": "未確認",
+       "condition": "",
+       "note": "様式に「太陽光・蓄電池は不要」と明記されています",
+       "source": "中部電力PG 特高記載例（様式AK1特高-202611） chuden-2026-tokko-kisairei.txt:1192",
+       "battery_na": true
+      },
+      {
+       "id": "5t-12",
+       "label": "様式5の2 発電機制御系ブロック図-ガバナ系-",
+       "unit": "",
+       "input_type": "選択",
+       "options": [
+        "添付する",
+        "準備中"
+       ],
+       "required": "未確認",
+       "condition": "",
+       "note": "様式に「太陽光・蓄電池は不要」と明記されています",
+       "source": "中部電力PG 特高記載例（様式AK1特高-202611） chuden-2026-tokko-kisairei.txt:1206",
+       "battery_na": true
+      },
+      {
+       "id": "5t-13",
+       "label": "様式5の3 発電機の飽和特性",
+       "unit": "",
+       "input_type": "選択",
+       "options": [
+        "添付する",
+        "準備中"
+       ],
+       "required": "未確認",
+       "condition": "",
+       "note": "様式に「太陽光・蓄電池は不要」と明記されています",
+       "source": "中部電力PG 特高記載例（様式AK1特高-202611） chuden-2026-tokko-kisairei.txt:1220",
+       "battery_na": true
+      },
+      {
+       "id": "5t-14",
+       "label": "様式5の13 火力等の周波数調整機能の仕様・性能",
+       "unit": "",
+       "input_type": "選択",
+       "options": [
+        "添付する",
+        "準備中"
+       ],
+       "required": "未確認",
+       "condition": "",
+       "note": "様式に「太陽光・蓄電池は不要」と明記されています",
+       "source": "中部電力PG 特高記載例（様式AK1特高-202611） chuden-2026-tokko-kisairei.txt:1826",
+       "battery_na": true
+      },
+      {
+       "id": "5t-15",
+       "label": "様式5の14 風力発電の出力特性-出力変化速度-",
+       "unit": "",
+       "input_type": "選択",
+       "options": [
+        "添付する",
+        "準備中"
+       ],
+       "required": "未確認",
+       "condition": "",
+       "note": "様式に「太陽光・蓄電池は不要」と明記されています",
+       "source": "中部電力PG 特高記載例（様式AK1特高-202611） chuden-2026-tokko-kisairei.txt:1890",
+       "battery_na": true
+      },
+      {
+       "id": "5t-16",
+       "label": "様式5の15 風力発電の出力特性-カットイン/カットアウト特性-",
+       "unit": "",
+       "input_type": "選択",
+       "options": [
+        "添付する",
+        "準備中"
+       ],
+       "required": "未確認",
+       "condition": "",
+       "note": "様式に「太陽光・蓄電池は不要」と明記されています",
+       "source": "中部電力PG 特高記載例（様式AK1特高-202611） chuden-2026-tokko-kisairei.txt:1904",
+       "battery_na": true
+      },
+      {
+       "id": "5t-17",
+       "label": "様式5の16 風力・太陽光発電の出力特性-周波数調定率-",
+       "unit": "",
+       "input_type": "選択",
+       "options": [
+        "添付する",
+        "準備中"
+       ],
+       "required": "未確認",
+       "condition": "",
+       "note": "様式に「蓄電池は不要」と明記されています",
+       "source": "中部電力PG 特高記載例（様式AK1特高-202611） chuden-2026-tokko-kisairei.txt:1918",
+       "battery_na": true
+      },
+      {
+       "id": "5t-18",
+       "label": "様式5の17 風力発電の出力変動対策の方法",
+       "unit": "",
+       "input_type": "選択",
+       "options": [
+        "添付する",
+        "準備中"
+       ],
+       "required": "未確認",
+       "condition": "",
+       "note": "様式に「太陽光・蓄電池は不要」と明記されています",
+       "source": "中部電力PG 特高記載例（様式AK1特高-202611） chuden-2026-tokko-kisairei.txt:1935",
+       "battery_na": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "form6",
+   "title": "土地調査結果",
+   "number": "様式6",
+   "sections": [
+    {
+     "title": "土地調査結果（代表1筆）",
+     "guide": "複数筆の場合は筆ごとに同じ欄を用意します。このシミュレーターでは代表1筆分です。発電設備と受電設備の設置場所が異なる場合は、いずれの場所も調査対象です",
+     "fields": [
+      {
+       "id": "6-1",
+       "label": "№",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "note": "東電・高圧の記載例では様式6は表題ページのみで項目の内訳は読み取れなかったため、この項目構成は中部・特高と四国・高圧の記載例で確認した同一構成に基づきます",
+       "source": "chuden-2026-tokko-kisairei.txt:1998"
+      },
+      {
+       "id": "6-2",
+       "label": "住所※1",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "note": "様式１の「（３）発電設備等設置場所の住所」と整合を図る。「他●筆」と纏めず一筆毎に記載",
+       "source": "chuden-2026-tokko-kisairei.txt:1988-1998、2045"
+      },
+      {
+       "id": "6-3",
+       "label": "用途",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "選択",
+       "options": [
+        "発電場所",
+        "受電場所",
+        "その他"
+       ],
+       "condition": null,
+       "note": "発電場所や受電場所に該当しない場所は「その他」を選択。記入例: 発電場所",
+       "source": "chuden-2026-tokko-kisairei.txt:1989-1998"
+      },
+      {
+       "id": "6-4",
+       "label": "所有区分",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "note": "登記簿や行政台帳等での確認結果を踏まえて記載。記入例: 民地／官地",
+       "source": "chuden-2026-tokko-kisairei.txt:1998-2003"
+      },
+      {
+       "id": "6-5",
+       "label": "地目",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "note": "登記簿や行政台帳等での確認結果を踏まえて記載。記入例: 田／宅地／公園／山林",
+       "source": "chuden-2026-tokko-kisairei.txt:1998-2003"
+      },
+      {
+       "id": "6-6",
+       "label": "所有者名※2",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "note": "国や自治体の所有の場合はその名称。不明の場合は「不明」と記載する例あり",
+       "source": "chuden-2026-tokko-kisairei.txt:1998、2027、2047"
+      },
+      {
+       "id": "6-7",
+       "label": "対応状況※3",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "note": "現地確認状況や地権者との交渉予定等を記載",
+       "source": "chuden-2026-tokko-kisairei.txt:1998、2048"
+      },
+      {
+       "id": "6-8",
+       "label": "添付書類の有無※4",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "選択",
+       "options": [
+        "有",
+        "無"
+       ],
+       "condition": null,
+       "note": "添付書類そのものの提出は「申込時点における書類の提出は任意」",
+       "source": "chuden-2026-tokko-kisairei.txt:1998、2049-2051"
+      },
+      {
+       "id": "6-9",
+       "label": "添付書類の種類",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": "添付書類が「有」の場合",
+       "note": "記入例: 地権者の同意書／土地利用に関する確認結果",
+       "source": "chuden-2026-tokko-kisairei.txt:1998、2015、2021"
+      }
+     ]
+    }
+   ],
+   "voltage": "両方"
+  }
+ ]
+}
