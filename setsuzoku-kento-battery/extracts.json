@@ -1,1 +1,145 @@
-{"claims":[{"claim":"論点1: 知見はどこに集まっているか（媒体・言語圏）","quotes":[{"file":"chuden-tokko-moushikomi-page.md","line":11,"text":"回答期間・回答方法"},{"file":"occto-2021-ak7-kaitosho-kisairei.txt","line":671,"text":"(a) 送配電等業務指針"},{"file":"greenbattery-2026-insight.md","line":3,"text":"# 蓄電池プロジェクトの系統連系はどう進む？ 手順と標準的な期間"}],"status":"根拠あり"},{"claim":"論点2: 蓄電池向けの記載例が公式に公開されているか","quotes":[{"file":"tepco-2026-koatu-tikudenti-kisairei.txt","line":4,"text":"接続検討申込書記載例 (系統用蓄電池単独向け※)"},{"file":"tepco-2026-koatu-tikudenti-kisairei.txt","line":10,"text":"様式AP2高圧-202504"}],"status":"根拠あり"},{"claim":"論点3: 蓄電池固有の記載項目","quotes":[{"file":"chuden-2026-tokko-kisairei.txt","line":320,"text":"なお、蓄電池の場合には、放電側をプラス表記、充電側をマイナス表記とし"},{"file":"tepco-2026-koatu-tikudenti-kisairei.txt","line":260,"text":"(放電側)+2000 [kW]"},{"file":"tepco-2026-koatu-tikudenti-kisairei.txt","line":260,"text":"(充電側)-1900 [kW]"},{"file":"chuden-2026-tokko-kisairei.txt","line":198,"text":"※10：電源種別が「揚水」または「蓄電池」の場合は、「特別措置の適用予定」の有無についてご選択ください。"},{"file":"chuden-2026-tokko-kisairei.txt","line":200,"text":"※11：電源種別が「蓄電池」の場合に「早期連系追加対策（充電制限）」の適用希望有無についてご選択ください。"},{"file":"yonden-2026-koatu-kinyurei.txt","line":187,"text":"最大 ： 発電機最大出力(４項の数値) － 自家消費最小電力(６項の数値)"}],"status":"根拠あり"},{"claim":"論点4: 申込時の添付資料・図面","note":"様式５の４・様式５の９の存在と整合の求めは原文で確認。添付書類の一覧そのものは未取得","quotes":[{"file":"chuden-2026-tokko-kisairei.txt","line":965,"text":"様式５の４「単線結線図」や様式５の９「保護リレーブロック図」"},{"file":"hepco-2026-system-access-manual.txt","line":3042,"text":"単線結線図、系統並解列箇所"}],"status":"一部のみ"},{"claim":"論点5: 検討料・回答期間などの手続き条件","quotes":[{"file":"chuden-tokko-moushikomi-page.md","line":35,"text":"1地点1検討あたり20万円（税別）の検討料が必要となります。"},{"file":"chuden-tokko-moushikomi-page.md","line":73,"text":"広域機関が策定した送配電等業務指針に基づき、原則、申込みの受付けから3ヶ月以内に回答いたします。"},{"file":"chuden-koatu-moushikomi-page.md","line":85,"text":"広域機関が策定した送配電等業務指針に基づき、原則、申込みの受付けから3ヶ月以内（逆変換装置を使用する発電出力500kW未満の案件については2ヶ月以内）に回答いたします。"}],"status":"根拠あり"},{"claim":"論点6: 様式と記載方法の根拠になる規程・ガイドライン","quotes":[{"file":"occto-2021-ak7-kaitosho-kisairei.txt","line":675,"text":"(d) 電力品質確保に係る系統連系技術要件ガイドライン"},{"file":"occto-2021-ak7-kaitosho-kisairei.txt","line":679,"text":"(f) 系統連系規程※追補版を含む"},{"file":"hepco-2026-system-access-manual.txt","line":613,"text":"２．接続検討の申込み"}],"status":"根拠あり"}],"question":"蓄電池（系統連系する蓄電池設備）の接続検討申込書について、記載例（記入見本）はどこにあり、蓄電池向けには何をどう書くのか","stopped":"調査の論点の全部に原文の場所が付いたため（論点4は一部のみ）","title":"接続検討申込書 蓄電池向け記載例","unreached":["北海道・東北・北陸・沖縄の各社の蓄電池向け接続検討申込書記載例（0周目の検索では公式の記載例が挙がらなかった）","関西電力送配電の蓄電池向け単独の記載例（申込様式一覧ページのみ挙がった）","系統連系規程 JEAC 9701 の本体（有料書籍。取得できたのは2013年追補版の改定通知のみ）","九州電力送配電の蓄電池向け記載例PDF本体（申込ページ内に掲載があることまでは検索記録で確認）"]}
+{
+ "claims": [
+  {
+   "claim": "論点1: 知見はどこに集まっているか（媒体・言語圏）",
+   "quotes": [
+    {
+     "file": "chuden-tokko-moushikomi-page.md",
+     "line": 11,
+     "text": "回答期間・回答方法"
+    },
+    {
+     "file": "occto-2021-ak7-kaitosho-kisairei.txt",
+     "line": 676,
+     "text": "(a) 送配電等業務指針"
+    },
+    {
+     "file": "greenbattery-2026-insight.md",
+     "line": 3,
+     "text": "# 蓄電池プロジェクトの系統連系はどう進む？ 手順と標準的な期間"
+    }
+   ],
+   "status": "根拠あり"
+  },
+  {
+   "claim": "論点2: 蓄電池向けの記載例が公式に公開されているか",
+   "quotes": [
+    {
+     "file": "tepco-2026-koatu-tikudenti-kisairei.txt",
+     "line": 4,
+     "text": "接続検討申込書記載例 (系統用蓄電池単独向け※)"
+    },
+    {
+     "file": "tepco-2026-koatu-tikudenti-kisairei.txt",
+     "line": 10,
+     "text": "様式AP2高圧-202504"
+    }
+   ],
+   "status": "根拠あり"
+  },
+  {
+   "claim": "論点3: 蓄電池固有の記載項目",
+   "quotes": [
+    {
+     "file": "chuden-2026-tokko-kisairei.txt",
+     "line": 320,
+     "text": "なお、蓄電池の場合には、放電側をプラス表記、充電側をマイナス表記とし"
+    },
+    {
+     "file": "tepco-2026-koatu-tikudenti-kisairei.txt",
+     "line": 260,
+     "text": "(放電側)+2000 [kW]"
+    },
+    {
+     "file": "tepco-2026-koatu-tikudenti-kisairei.txt",
+     "line": 260,
+     "text": "(充電側)-1900 [kW]"
+    },
+    {
+     "file": "chuden-2026-tokko-kisairei.txt",
+     "line": 198,
+     "text": "※10：電源種別が「揚水」または「蓄電池」の場合は、「特別措置の適用予定」の有無についてご選択ください。"
+    },
+    {
+     "file": "chuden-2026-tokko-kisairei.txt",
+     "line": 200,
+     "text": "※11：電源種別が「蓄電池」の場合に「早期連系追加対策（充電制限）」の適用希望有無についてご選択ください。"
+    },
+    {
+     "file": "yonden-2026-koatu-kinyurei.txt",
+     "line": 187,
+     "text": "最大 ： 発電機最大出力(４項の数値) － 自家消費最小電力(６項の数値)"
+    }
+   ],
+   "status": "根拠あり"
+  },
+  {
+   "claim": "論点4: 申込時の添付資料・図面",
+   "note": "様式５の４・様式５の９の存在と整合の求めは原文で確認。添付書類の一覧そのものは未取得",
+   "quotes": [
+    {
+     "file": "chuden-2026-tokko-kisairei.txt",
+     "line": 970,
+     "text": "様式５の４「単線結線図」や様式５の９「保護リレーブロック図」"
+    },
+    {
+     "file": "hepco-2026-system-access-manual.txt",
+     "line": 3080,
+     "text": "単線結線図、系統並解列箇所"
+    }
+   ],
+   "status": "一部のみ"
+  },
+  {
+   "claim": "論点5: 検討料・回答期間などの手続き条件",
+   "quotes": [
+    {
+     "file": "chuden-tokko-moushikomi-page.md",
+     "line": 35,
+     "text": "1地点1検討あたり20万円（税別）の検討料が必要となります。"
+    },
+    {
+     "file": "chuden-tokko-moushikomi-page.md",
+     "line": 73,
+     "text": "広域機関が策定した送配電等業務指針に基づき、原則、申込みの受付けから3ヶ月以内に回答いたします。"
+    },
+    {
+     "file": "chuden-koatu-moushikomi-page.md",
+     "line": 85,
+     "text": "広域機関が策定した送配電等業務指針に基づき、原則、申込みの受付けから3ヶ月以内（逆変換装置を使用する発電出力500kW未満の案件については2ヶ月以内）に回答いたします。"
+    }
+   ],
+   "status": "根拠あり"
+  },
+  {
+   "claim": "論点6: 様式と記載方法の根拠になる規程・ガイドライン",
+   "quotes": [
+    {
+     "file": "occto-2021-ak7-kaitosho-kisairei.txt",
+     "line": 680,
+     "text": "(d) 電力品質確保に係る系統連系技術要件ガイドライン"
+    },
+    {
+     "file": "occto-2021-ak7-kaitosho-kisairei.txt",
+     "line": 684,
+     "text": "(f) 系統連系規程※追補版を含む"
+    },
+    {
+     "file": "hepco-2026-system-access-manual.txt",
+     "line": 615,
+     "text": "２．接続検討の申込み"
+    }
+   ],
+   "status": "根拠あり"
+  }
+ ],
+ "question": "蓄電池（系統連系する蓄電池設備）の接続検討申込書について、記載例（記入見本）はどこにあり、蓄電池向けには何をどう書くのか",
+ "stopped": "調査の論点の全部に原文の場所が付いたため（論点4は一部のみ）",
+ "title": "接続検討申込書 蓄電池向け記載例",
+ "unreached": [
+  "北海道・東北・北陸・沖縄の各社の蓄電池向け接続検討申込書記載例（0周目の検索では公式の記載例が挙がらなかった）",
+  "関西電力送配電の蓄電池向け単独の記載例（申込様式一覧ページのみ挙がった）",
+  "系統連系規程 JEAC 9701 の本体（有料書籍。取得できたのは2013年追補版の改定通知のみ）",
+  "九州電力送配電の蓄電池向け記載例PDF本体（申込ページ内に掲載があることまでは検索記録で確認）"
+ ]
+}

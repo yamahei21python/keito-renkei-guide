@@ -9,28 +9,28 @@
    "quotes": [
     {
      "file": "meti-2026-hinshitsu-gl.txt",
-     "line": 514,
+     "line": 523,
      "text": "１０１±６Ｖ、標準電圧２００Ｖに対しては２０２±２"
     },
     {
      "file": "meti-2026-hinshitsu-gl.txt",
-     "line": 532,
+     "line": 541,
      "text": "者において、進相無効電力制御機能、力率一定制御機能又は出力制御機能によ"
     },
     {
      "file": "tepco-2023-setsubi-sekkei.txt",
-     "line": 391,
+     "line": 395,
      "text": "適 正 値（ 101±6V，202±20V）を 逸 脱 す る お そ れ が あ る 場 合 に は ，自 動 的 に"
     },
     {
      "file": "tepco-2023-setsubi-sekkei.txt",
-     "line": 393,
+     "line": 397,
      "end": 395,
      "text": "対策等とは，発電設備等の進相運転，力率改善用コンデンサの制御，パワ…償装置（ＳＶＣ）などによる対策となります。"
     },
     {
      "file": "tepco-2026-renkei-yoken.txt",
-     "line": 744,
+     "line": 756,
      "text": "の力率【80%～100%（1％刻み）】で進相運転を行う機能（力率一定制御）"
     }
    ]
@@ -41,27 +41,27 @@
    "quotes": [
     {
      "file": "tepco-2026-renkei-yoken.txt",
-     "line": 249,
+     "line": 251,
      "text": "ため，原則として系統側からみて遅れ力率 85%以上とするとともに，進み力率"
     },
     {
      "file": "tepco-2026-renkei-yoken.txt",
-     "line": 255,
+     "line": 257,
      "text": "側からみて遅れ力率 80%まで制御できるものといたします。"
     },
     {
      "file": "kansai-2022-renkei-yoken.txt",
-     "line": 258,
+     "line": 259,
      "text": "め，原則として系統側からみて遅れ力率85パーセント以上とするとともに，進"
     },
     {
      "file": "meti-2026-hinshitsu-gl.txt",
-     "line": 488,
+     "line": 496,
      "text": "こととし、力率を系統側からみて遅れ９５％以上とすればよいものとする。"
     },
     {
      "file": "meti-2026-hinshitsu-gl.txt",
-     "line": 483,
+     "line": 491,
      "text": "側からみて進み力率（蓄電設備側からみて遅れ力率）としてもよいものとす"
     },
     {
@@ -77,7 +77,7 @@
    "quotes": [
     {
      "file": "kansai-2022-renkei-yoken.txt",
-     "line": 272,
+     "line": 274,
      "text": "流出電流を総合電流歪率５パーセント以下に，かつ，各次電流歪率３パーセン"
     },
     {
@@ -92,7 +92,7 @@
     },
     {
      "file": "tepco-2026-renkei-yoken.txt",
-     "line": 266,
+     "line": 268,
      "text": "波流出電流を総合電流歪率５%，各次電流歪率３%以下としていただきます。"
     }
    ]
@@ -103,37 +103,37 @@
    "quotes": [
     {
      "file": "tepco-2026-renkei-yoken.txt",
-     "line": 571,
+     "line": 579,
      "text": "単独運転防止のため，過電圧リレー，不足電圧リレー，周波数上昇リレー，"
     },
     {
      "file": "tepco-2026-renkei-yoken.txt",
-     "line": 575,
+     "line": 583,
      "text": "を組み合わせた単独運転検出機能を有する装置を設置していただきます。"
     },
     {
      "file": "tepco-2026-renkei-yoken.txt",
-     "line": 587,
+     "line": 596,
      "text": "単独運転検出機能の整定値例は系統連系規程によります。"
     },
     {
      "file": "tepco-2026-renkei-yoken.txt",
-     "line": 1371,
+     "line": 1397,
      "text": "逆潮流が無い場合，単独運転防止のため，逆電力リレー及び周波数低下リ"
     },
     {
      "file": "tepco-2026-renkei-yoken.txt",
-     "line": 1385,
+     "line": 1411,
      "text": "出し，発電設備等が停止，または解列する場合は，逆電力リレーを省略でき"
     },
     {
      "file": "jet-2025-hogo-tebiki.txt",
-     "line": 615,
+     "line": 623,
      "text": "・受動的方式／能動的方式の検出要素には，単独運転を検出する際の要素（周波数変化率，電圧位"
     },
     {
      "file": "jet-2025-hogo-tebiki.txt",
-     "line": 734,
+     "line": 744,
      "text": "再並列時許容周波数対応については、出荷時整定値が 50.1Hz/60.1Hz の場合チェックをお願いし"
     }
    ]
@@ -149,37 +149,37 @@
     },
     {
      "file": "tepco-2026-renkei-yoken.txt",
-     "line": 371,
+     "line": 375,
      "text": "な影響を与えることを防止するため，発電設備等の種別毎に定められる FRT"
     },
     {
      "file": "tepco-2026-renkei-yoken.txt",
-     "line": 383,
+     "line": 388,
      "text": "残電圧 20%以上       残電圧 20%未満     残電圧 52%以上・位相"
     },
     {
      "file": "tepco-2026-renkei-yoken.txt",
-     "line": 415,
+     "line": 420,
      "text": "0.3 秒以下         0.3 秒以下         0.3 秒以下         ｻｲｸﾙ間継続"
     },
     {
      "file": "tepco-2026-renkei-yoken.txt",
-     "line": 416,
+     "line": 421,
      "text": "・電圧復帰後 1.0 秒以   ・電圧復帰後 1.0 秒以   ・電圧復帰後 1.0 秒以   ・ﾗﾝﾌﾟ上の±2Hz/s"
     },
     {
      "file": "tepco-2026-renkei-yoken.txt",
-     "line": 411,
+     "line": 416,
      "text": "め,0.4 秒以内の復帰                    め,0.4 秒以内の復帰"
     },
     {
      "file": "jet-2025-hogo-tebiki.txt",
-     "line": 577,
+     "line": 584,
      "text": "周波数低下（UFR）            47.5Hz/57.0   2秒"
     },
     {
      "file": "occto-2025-gridcode22.txt",
-     "line": 152,
+     "line": 153,
      "text": "周波数変化率（df/dt）が増加した場合の運転継続と制限値を規定する。[事故時]"
     }
    ]
@@ -190,42 +190,42 @@
    "quotes": [
     {
      "file": "jet-2025-hogo-tebiki.txt",
-     "line": 579,
+     "line": 586,
      "text": "・系統連系規程における整定範囲例は下記になります。"
     },
     {
      "file": "jet-2025-hogo-tebiki.txt",
-     "line": 581,
+     "line": 588,
      "text": "交流過電圧（OVR）   110～120%     0.5～2 秒"
     },
     {
      "file": "jet-2025-hogo-tebiki.txt",
-     "line": 582,
+     "line": 589,
      "text": "交流不足電圧（UVR）  80～90%       0.5～2 秒"
     },
     {
      "file": "jet-2025-hogo-tebiki.txt",
-     "line": 583,
+     "line": 590,
      "text": "周波数上昇（OFR）   50.5～51.5Hz  0.5～2 秒"
     },
     {
      "file": "jet-2025-hogo-tebiki.txt",
-     "line": 585,
+     "line": 592,
      "text": "周波数低下（UFR）   47.5～49.5Hz  0.5～2 秒"
     },
     {
      "file": "tepco-2026-renkei-yoken.txt",
-     "line": 2542,
+     "line": 2593,
      "text": "護できないおそれがあるときは，逆電力リレーを設置していただきます。"
     },
     {
      "file": "chuden-2023-seigyo-spec.txt",
-     "line": 767,
+     "line": 773,
      "text": "◇ 定格出力の 1%単位での制御とすること。（出力上限値に対して瞬時値レベルで正"
     },
     {
      "file": "chuden-2023-seigyo-spec.txt",
-     "line": 751,
+     "line": 757,
      "text": "◇ PCS 等定格出力の 100→0％出力（0→100％出力）までの出力変化時間を，5～10 分"
     },
     {
