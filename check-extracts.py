@@ -13,7 +13,10 @@ import subprocess, sys
 from pathlib import Path
 
 ROOT = Path(__file__).parent
-REPORT = Path.home() / 'workspace/custom-skills/imozuru/scripts/report.py'
+_CANDIDATES = [Path.home() / 'workspace/custom-skills/imozuru/scripts/report.py',
+               Path.home() / '.config/opencode/skills/imozuru/scripts/report.py',
+               Path.home() / 'workspace/custom-skills/imozuru/scripts/report.py']
+REPORT = next((p for p in _CANDIDATES if p.exists()), _CANDIDATES[0])
 FOLDERS = ['setsuzoku-kento-battery', 'kouji-futankin',
            'setsuzoku-keitai', 'gijutsu-yoken']
 
