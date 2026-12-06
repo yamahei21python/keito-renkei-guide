@@ -1638,7 +1638,7 @@
     }
    ],
    "voltage": "両方",
-   "voltage_note": "特高では様式番号の構成が異なります（中部の記載例では設備仕様は様式3の2〜3の4側）。ここでは項目の内容を共通の目安として表示しています"
+   "voltage_note": "特高では様式番号の構成が異なります（中部の記載例では設備仕様は様式3の2〜3の4側）。高圧AP2では3の2=直流発電設備等・3の3=直流発電設備仕様・保護リレー等ですが、特高AK1では3の2=誘導機・3の3=二次励磁巻線形誘導機で、名称・内容とも別物です。ここでは項目の内容を共通の目安として表示しています"
   },
   {
    "id": "form3-3",
@@ -1978,7 +1978,7 @@
     }
    ],
    "voltage": "両方",
-   "voltage_note": "特高では様式番号の構成が異なります（中部の記載例では設備仕様は様式3の2〜3の4側）。ここでは項目の内容を共通の目安として表示しています"
+   "voltage_note": "特高では様式番号の構成が異なります（中部の記載例では設備仕様は様式3の2〜3の4側）。高圧AP2では3の2=直流発電設備等・3の3=直流発電設備仕様・保護リレー等ですが、特高AK1では3の2=誘導機・3の3=二次励磁巻線形誘導機で、名称・内容とも別物です。ここでは項目の内容を共通の目安として表示しています"
   },
   {
    "id": "form3-5",
@@ -2385,6 +2385,486 @@
     }
    ],
    "voltage": "高圧"
+  },
+  {
+   "id": "form3-4t",
+   "number": "様式3の4（特高）",
+   "title": "発電設備仕様（逆変換装置）",
+   "sections": [
+    {
+     "title": "1．全般",
+     "guide": "号機ごとに「（既設/新設/増設を選択下さい）」。蓄電池の記載例（中部・特高 AK1）では原動機の種類は「蓄電池」、台数はPCSの台数",
+     "fields": [
+      {
+       "id": "34t-1",
+       "label": "1．（１）原動機の種類",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "source": "chuden-2026-tokko-kisairei.txt:793",
+       "note": "蓄電池の記載例では「蓄電池」"
+      },
+      {
+       "id": "34t-2",
+       "label": "1．（２）台数（逆変換装置またはＰＣＳの台数）",
+       "unit": "台",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "source": "chuden-2026-tokko-kisairei.txt:794"
+      }
+     ]
+    },
+    {
+     "title": "2．逆変換装置",
+     "guide": "特高（中部AK1）の様式3の4。定格容量・定格出力は充電側マイナス・放電側プラスで併記する。風力・太陽光だけの項目は蓄電池では記載不要",
+     "fields": [
+      {
+       "id": "34t-3",
+       "label": "2．（１）メーカ･型式",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "source": "chuden-2026-tokko-kisairei.txt:798"
+      },
+      {
+       "id": "34t-4",
+       "label": "2．（２）電気方式",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "選択",
+       "options": [
+        "三相３線式",
+        "単相３線式",
+        "単相２線式"
+       ],
+       "condition": null,
+       "source": "chuden-2026-tokko-kisairei.txt:799"
+      },
+      {
+       "id": "34t-5",
+       "label": "2．（３）定格容量（放電側）",
+       "unit": "kVA",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "source": "chuden-2026-tokko-kisairei.txt:801",
+       "note": "放電側をプラス表記"
+      },
+      {
+       "id": "34t-6",
+       "label": "2．（３）定格容量（充電側）",
+       "unit": "kVA",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "source": "chuden-2026-tokko-kisairei.txt:801",
+       "note": "充電側はマイナス表記"
+      },
+      {
+       "id": "34t-7",
+       "label": "2．（４）定格出力（放電側）",
+       "unit": "kW",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "source": "chuden-2026-tokko-kisairei.txt:803",
+       "note": "放電側をプラス表記。様式2の定格出力合計（放電側）と同一の数値にする"
+      },
+      {
+       "id": "34t-8",
+       "label": "2．（４）定格出力（充電側）",
+       "unit": "kW",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "source": "chuden-2026-tokko-kisairei.txt:803",
+       "note": "充電側はマイナス表記。様式2の定格出力合計（充電側）と同一の数値にする"
+      },
+      {
+       "id": "34t-9",
+       "label": "2．（５）出力変化範囲",
+       "unit": "kW",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "source": "chuden-2026-tokko-kisairei.txt:805",
+       "note": "範囲で記載。（４）定格出力の値が範囲内に含まれるように記載"
+      },
+      {
+       "id": "34t-10",
+       "label": "2．（６）定格電圧・運転可能電圧範囲",
+       "unit": "kV",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "source": "chuden-2026-tokko-kisairei.txt:806",
+       "note": "運転可能電圧範囲はpuで記載"
+      },
+      {
+       "id": "34t-11",
+       "label": "2．（７）力率（定格）",
+       "unit": "%",
+       "required": "必須",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "source": "chuden-2026-tokko-kisairei.txt:808",
+       "note": "「必ずご記載ください」"
+      },
+      {
+       "id": "34t-12",
+       "label": "2．（８）力率（運転可能範囲）",
+       "unit": "%",
+       "required": "必須",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "source": "chuden-2026-tokko-kisairei.txt:809",
+       "note": "遅れ○%～進み○%の形で記載"
+      },
+      {
+       "id": "34t-13",
+       "label": "2．（９）電圧・無効電力制御",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "選択",
+       "options": null,
+       "condition": null,
+       "source": "chuden-2026-tokko-kisairei.txt:811",
+       "note": "電圧一定制御、力率一定制御などの制御機能について記載"
+      },
+      {
+       "id": "34t-14",
+       "label": "2．（10）定格周波数",
+       "unit": "Hz",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "source": "chuden-2026-tokko-kisairei.txt:813"
+      },
+      {
+       "id": "34t-15",
+       "label": "2．（11）連続運転可能周波数",
+       "unit": "Hz",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "source": "chuden-2026-tokko-kisairei.txt:814",
+       "note": "範囲で記載"
+      },
+      {
+       "id": "34t-16",
+       "label": "2．（11）運転可能周波数",
+       "unit": "Hz",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "source": "chuden-2026-tokko-kisairei.txt:814",
+       "note": "範囲で記載"
+      },
+      {
+       "id": "34t-17",
+       "label": "2．（12）周波数低下時の運転継続時間 0.97pu時",
+       "unit": "分",
+       "required": "条件付き必須",
+       "input_type": "数値",
+       "options": null,
+       "condition": "FRT要件非適用の設備は記載不要。それ以外は0.97pu時／0.96pu時の両方を記載",
+       "source": "chuden-2026-tokko-kisairei.txt:816",
+       "note": "「※0.97pu時／0.96pu時、両方記載ください」"
+      },
+      {
+       "id": "34t-18",
+       "label": "2．（12）周波数低下時の運転継続時間 0.96pu時",
+       "unit": "分",
+       "required": "条件付き必須",
+       "input_type": "数値",
+       "options": null,
+       "condition": "FRT要件非適用の設備は記載不要。それ以外は0.97pu時／0.96pu時の両方を記載",
+       "source": "chuden-2026-tokko-kisairei.txt:816",
+       "note": "「※0.97pu時／0.96pu時、両方記載ください」"
+      },
+      {
+       "id": "34t-19",
+       "label": "2．（13）並列時許容周波数（上限） 設定可能範囲",
+       "unit": "Hz",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "source": "chuden-2026-tokko-kisairei.txt:819",
+       "note": "範囲で記載"
+      },
+      {
+       "id": "34t-20",
+       "label": "2．（13）並列時許容周波数（上限） 設定値",
+       "unit": "Hz",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "source": "chuden-2026-tokko-kisairei.txt:819"
+      },
+      {
+       "id": "34t-21",
+       "label": "2．（14）周波数調定率設定可能範囲（風力・太陽光の場合）",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "source": "chuden-2026-tokko-kisairei.txt:823",
+       "note": "風力・太陽光の場合のみ。蓄電池は対象外",
+       "battery_na": true
+      },
+      {
+       "id": "34t-22",
+       "label": "2．（15）周波数制御応答性（風力・太陽光の場合）",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "source": "chuden-2026-tokko-kisairei.txt:824",
+       "note": "風力・太陽光の場合のみ。「蓄電池の場合は記載不要です」と明記",
+       "battery_na": true
+      },
+      {
+       "id": "34t-23",
+       "label": "2．（16）不感帯設定可能範囲（風力・太陽光の場合）",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "source": "chuden-2026-tokko-kisairei.txt:826",
+       "note": "風力・太陽光の場合のみ。蓄電池は対象外",
+       "battery_na": true
+      },
+      {
+       "id": "34t-24",
+       "label": "2．（17）リザーブ量（風力・太陽光の場合）",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "source": "chuden-2026-tokko-kisairei.txt:828",
+       "note": "風力・太陽光の場合のみ。蓄電池は対象外",
+       "battery_na": true
+      },
+      {
+       "id": "34t-25",
+       "label": "2．（18）自動同期検定機能（自励式の場合）",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "選択",
+       "options": [
+        "有",
+        "無"
+       ],
+       "condition": "自励式の場合（該当する場合、有無を選択下さい）",
+       "source": "chuden-2026-tokko-kisairei.txt:830"
+      },
+      {
+       "id": "34t-26",
+       "label": "2．（19）系統並解列箇所",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "source": "chuden-2026-tokko-kisairei.txt:832",
+       "note": "記入例: 添付 様式５の４ 参照"
+      },
+      {
+       "id": "34t-27",
+       "label": "2．（20）通電電流制限値",
+       "unit": "%",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "source": "chuden-2026-tokko-kisairei.txt:834",
+       "note": "記入例: 120[%]"
+      },
+      {
+       "id": "34t-28",
+       "label": "2．（21）系統事故時の力率制御時間",
+       "unit": "ms",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "source": "chuden-2026-tokko-kisairei.txt:836",
+       "note": "記入例: 5[ms]"
+      },
+      {
+       "id": "34t-29",
+       "label": "2．（22）主回路方式",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "選択",
+       "options": [
+        "自励式（電圧形）",
+        "自励式（電流形）",
+        "他励式"
+       ],
+       "condition": null,
+       "source": "chuden-2026-tokko-kisairei.txt:837"
+      },
+      {
+       "id": "34t-30",
+       "label": "2．（23）出力制御方式",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "選択",
+       "options": null,
+       "condition": null,
+       "source": "chuden-2026-tokko-kisairei.txt:839",
+       "note": "様式で「出力制御方式を選択下さい」とされています"
+      },
+      {
+       "id": "34t-31",
+       "label": "2．（24）事故時運転継続（ＦＲＴ）要件適用の有無",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "選択",
+       "options": [
+        "有",
+        "無"
+       ],
+       "condition": null,
+       "source": "chuden-2026-tokko-kisairei.txt:841"
+      },
+      {
+       "id": "34t-32",
+       "label": "2．（25）高調波電流歪率 総合",
+       "unit": "%",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "source": "chuden-2026-tokko-kisairei.txt:842"
+      },
+      {
+       "id": "34t-33",
+       "label": "2．（25）高調波電流歪率 各次最大（次数・値）",
+       "unit": "%",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "source": "chuden-2026-tokko-kisairei.txt:842",
+       "note": "第○次の値で記載"
+      },
+      {
+       "id": "34t-34",
+       "label": "2．（26）発電機の出力特性（風力の場合）",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "source": "chuden-2026-tokko-kisairei.txt:846",
+       "note": "風力の場合のみ（記入例: 添付 様式５の１４～１５ 参照）。蓄電池は対象外",
+       "battery_na": true
+      },
+      {
+       "id": "34t-35",
+       "label": "2．（27）発電機の周波数調定率（風力・太陽光の場合）",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "source": "chuden-2026-tokko-kisairei.txt:848",
+       "note": "風力・太陽光の場合のみ。参照先の様式5の16自体が「蓄電池は不要」（chuden-2026-tokko-kisairei.txt:1920）",
+       "battery_na": true
+      },
+      {
+       "id": "34t-36",
+       "label": "2．（28）出力変動対策の方法（風力の場合）",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "自由記述",
+       "options": null,
+       "condition": null,
+       "source": "chuden-2026-tokko-kisairei.txt:850",
+       "note": "風力の場合のみ。蓄電池は対象外",
+       "battery_na": true
+      },
+      {
+       "id": "34t-37",
+       "label": "2．（29）蓄電池設置（出力変動対策）の有無（風力の場合）",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "選択",
+       "options": [
+        "有",
+        "無"
+       ],
+       "condition": null,
+       "source": "chuden-2026-tokko-kisairei.txt:851",
+       "note": "風力の出力変動対策としての蓄電池の欄。蓄電池単独の案件では対象外",
+       "battery_na": true
+      },
+      {
+       "id": "34t-38",
+       "label": "2．（30）ウィンドファームコントローラーの有無（風力の場合）",
+       "unit": null,
+       "required": "未確認",
+       "input_type": "選択",
+       "options": [
+        "有",
+        "無"
+       ],
+       "condition": null,
+       "source": "chuden-2026-tokko-kisairei.txt:852",
+       "note": "風力の場合のみ（該当する場合、有無を選択下さい）。蓄電池は対象外",
+       "battery_na": true
+      },
+      {
+       "id": "34t-39",
+       "label": "2．（31）蓄電容量 出力",
+       "unit": "kW",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "source": "chuden-2026-tokko-kisairei.txt:853",
+       "note": "蓄電池定格出力。様式2の定格出力と同値で記載"
+      },
+      {
+       "id": "34t-40",
+       "label": "2．（31）蓄電容量 時間",
+       "unit": "h",
+       "required": "未確認",
+       "input_type": "数値",
+       "options": null,
+       "condition": null,
+       "source": "chuden-2026-tokko-kisairei.txt:853",
+       "note": "定格出力時の出力可能時間"
+      }
+     ]
+    }
+   ],
+   "voltage": "特高"
   },
   {
    "id": "form3-5t",
@@ -3467,7 +3947,7 @@
       },
       {
        "id": "5t-7",
-       "label": "様式5の11 線路インピーダンス関係",
+       "label": "様式5の11 インピーダンスマップ",
        "unit": null,
        "required": "条件付き必須",
        "input_type": "選択",
@@ -3481,7 +3961,7 @@
       },
       {
        "id": "5t-8",
-       "label": "様式5の18 励磁特性曲線関係",
+       "label": "様式5の18 変圧器励磁特性曲線",
        "unit": null,
        "required": "必須",
        "input_type": "選択",
@@ -3502,10 +3982,10 @@
         "添付する",
         "準備中"
        ],
-       "required": "未確認",
+       "required": "必須",
        "condition": "",
-       "note": "中部の特高様式に存在しますが、「蓄電池は不要」の明記も蓄電池向けの指示もないため、要否は提出先に確認してください",
-       "source": "中部電力PG 特高記載例（様式AK1特高-202611） chuden-2026-tokko-kisairei.txt:1677"
+       "note": "「太陽光・蓄電池は不要」の注記がなく、東電PGの特高書類一覧でも全電源種〇（tepco-2026-shiryo5.txt:451）のため、蓄電池でも提出対象として必須とする",
+       "source": "中部電力PG 特高記載例（様式AK1特高-202611） chuden-2026-tokko-kisairei.txt:1677／tepco-2026-shiryo5.txt:451"
       },
       {
        "id": "5t-10",
@@ -3578,7 +4058,7 @@
        "required": "未確認",
        "condition": "",
        "note": "様式に「太陽光・蓄電池は不要」と明記されています",
-       "source": "中部電力PG 特高記載例（様式AK1特高-202611） chuden-2026-tokko-kisairei.txt:1826",
+       "source": "中部電力PG 特高記載例（様式AK1特高-202611） chuden-2026-tokko-kisairei.txt:1826、1831",
        "battery_na": true
       },
       {
@@ -3593,7 +4073,7 @@
        "required": "未確認",
        "condition": "",
        "note": "様式に「太陽光・蓄電池は不要」と明記されています",
-       "source": "中部電力PG 特高記載例（様式AK1特高-202611） chuden-2026-tokko-kisairei.txt:1890",
+       "source": "中部電力PG 特高記載例（様式AK1特高-202611） chuden-2026-tokko-kisairei.txt:1890、1898",
        "battery_na": true
       },
       {
@@ -3608,7 +4088,7 @@
        "required": "未確認",
        "condition": "",
        "note": "様式に「太陽光・蓄電池は不要」と明記されています",
-       "source": "中部電力PG 特高記載例（様式AK1特高-202611） chuden-2026-tokko-kisairei.txt:1904",
+       "source": "中部電力PG 特高記載例（様式AK1特高-202611） chuden-2026-tokko-kisairei.txt:1904、1912",
        "battery_na": true
       },
       {
@@ -3623,7 +4103,7 @@
        "required": "未確認",
        "condition": "",
        "note": "様式に「蓄電池は不要」と明記されています",
-       "source": "中部電力PG 特高記載例（様式AK1特高-202611） chuden-2026-tokko-kisairei.txt:1918",
+       "source": "中部電力PG 特高記載例（様式AK1特高-202611） chuden-2026-tokko-kisairei.txt:1918、1920",
        "battery_na": true
       },
       {
@@ -3638,7 +4118,22 @@
        "required": "未確認",
        "condition": "",
        "note": "様式に「太陽光・蓄電池は不要」と明記されています",
-       "source": "中部電力PG 特高記載例（様式AK1特高-202611） chuden-2026-tokko-kisairei.txt:1935",
+       "source": "中部電力PG 特高記載例（様式AK1特高-202611） chuden-2026-tokko-kisairei.txt:1935、1942",
+       "battery_na": true
+      },
+      {
+       "id": "5t-19",
+       "label": "様式5の13別紙1 火力等の周波数調整機能の仕様・性能 −出力低下防止機能特性−",
+       "unit": "",
+       "input_type": "選択",
+       "options": [
+        "添付する",
+        "準備中"
+       ],
+       "required": "未確認",
+       "condition": "",
+       "note": "様式5の13の一部（別紙1）。出力低下防止機能の特性図の添付用紙で、様式3の1（13）・3の2（12）・3の3（13）から参照される。様式に「太陽光・蓄電池は不要」と明記されています",
+       "source": "中部電力PG 特高記載例（様式AK1特高-202611） chuden-2026-tokko-kisairei.txt:1877-1889、1884",
        "battery_na": true
       }
      ]

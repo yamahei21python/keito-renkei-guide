@@ -113,7 +113,8 @@ check("様式3の5特高=10", countForm("form3-5t") === 10);
 check("様式4の1特高=13", countForm("form4-1t") === 13);
 check("様式4の2特高=16", countForm("form4-2t") === 16);
 check("様式4の3特高=5", countForm("form4-3t") === 5);
-check("様式5特高=18", countForm("form5t") === 18);
+check("様式5特高=19", countForm("form5t") === 19);
+check("様式3の4特高=40", countForm("form3-4t") === 40);
 
 // 11. 様式またぎの整合チェック
 r = validate({ "2-29": 2000, "35-7": 2000 }, DATA);
