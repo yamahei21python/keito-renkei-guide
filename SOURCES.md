@@ -62,3 +62,4 @@ PDF原典はリポジトリに含めていないため、取得元のURLをこ�
 - tepco-2026-shiyoukengen-kokuchi（setsuzoku-kento-battery）: https://www.tepco.co.jp/pg/consignment/workshop/information/renewable/adjustment/20260918.html
 - yonden-2026-shiyoukengen（setsuzoku-kento-battery）: https://www.yonden.co.jp/nw/assets/consignment_service/info/shiyoukengen.pdf
 - tepco-2026-shiryo5（setsuzoku-kento-battery）: https://www4.tepco.co.jp/pg/consignment/retailservice/pdf/20260817H_hatsudenmoushikomi.pdf
+- meti-2026-wg14-shiryo2（setsuzoku-keitai）: https://www.meti.go.jp/shingikai/enecho/denryoku_gas/saisei_kano/smart_power_grid_wg/pdf/014_02_00.pdf
