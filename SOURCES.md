@@ -69,3 +69,6 @@ PDF原典はリポジトリに含めていないため、取得元のURLをこ�
 - rikuden-2026-access-tokkou（setsuzoku-kento-battery）: https://www.rikuden.co.jp/nw_rule/attach/access_tokkou.pdf
 - chugoku-2026-hoshoukin-news（kouji-futankin）: https://www.energia.co.jp/nw/energy/kaitori/contact/news/20260331.html
 - kansai-2026-supply-construction（kouji-futankin）: https://www.kansai-td.co.jp/application/supply-construction.html
+- occto-2022-n1-honkaku（setsuzoku-keitai）: https://www.occto.or.jp/assets/article/oshirase/files/2.kitei_shishin_sankou_220330.pdf
+- hepco-yosou-tide-09（setsuzoku-keitai）: https://www.hepco.co.jp/network/con_service/public_document/pdf/map_forecast_tide_list_09.pdf
+- rikuden-yosou-154（setsuzoku-keitai）: http://www.rikuden.co.jp/nw_notification/attach/yosou_154ijou_tr.pdf
