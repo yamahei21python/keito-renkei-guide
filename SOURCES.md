@@ -53,3 +53,12 @@ PDF原典はリポジトリに含めていないため、取得元のURLをこ�
 - occto-2025-gridcode22（gijutsu-yoken）: https://www.occto.or.jp/assets/iinkai/gridcode/22/gridcode_22_03.pdf
 - mpmgmt-2026-frt（gijutsu-yoken）: https://energy.mpmgmt.co.jp/blog/grid-interconnection-frt-voltage-frequency-pcs
 - rpr-report（gijutsu-yoken）: 本人の別調査の成果物（Mac ~/Myproject/playground/rpr-report/、URLなし）
+- meti-2026-wg11-shiryo2（setsuzoku-kento-battery）: https://www.meti.go.jp/shingikai/enecho/denryoku_gas/saisei_kano/smart_power_grid_wg/pdf/011_02_00.pdf
+- occto-2026-kitei-henkou-gaiyou（setsuzoku-kento-battery）: https://www.occto.or.jp/assets/iken/2026_260408_ikenboshu.html/4.teikan_kitei_shishin_setsumei_20260408.pdf
+- occto-2026-hyougiinkai-hosoku（setsuzoku-kento-battery）: http://www.occto.or.jp/assets/hyougiinkai/002779/2026_1_besshi_1.pdf
+- tepco-2026-jougen-kokuchi（setsuzoku-kento-battery）: https://www.tepco.co.jp/pg/consignment/workshop/information/renewable/adjustment/20260724_01.html
+- tohoku-2026-jougen-detail（setsuzoku-kento-battery）: https://nw.tohoku-epco.co.jp/consignment/request/emit/upper_limit/pdf/detail_260724.pdf
+- tepco-2026-shiyoukengen-faq（setsuzoku-kento-battery）: https://www.tepco.co.jp/pg/consignment/workshop/information/renewable/adjustment/pdf/20260918_faq.pdf
+- tepco-2026-shiyoukengen-kokuchi（setsuzoku-kento-battery）: https://www.tepco.co.jp/pg/consignment/workshop/information/renewable/adjustment/20260918.html
+- yonden-2026-shiyoukengen（setsuzoku-kento-battery）: https://www.yonden.co.jp/nw/assets/consignment_service/info/shiyoukengen.pdf
+- tepco-2026-shiryo5（setsuzoku-kento-battery）: https://www4.tepco.co.jp/pg/consignment/retailservice/pdf/20260817H_hatsudenmoushikomi.pdf
