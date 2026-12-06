@@ -7,7 +7,7 @@ PDF原典はリポジトリに含めていないため、取得元のURLをこ�
 - yonden-2026-koatu-kinyurei（setsuzoku-kento-battery）: https://www.yonden.co.jp/nw/assets/renewable_energy/procedure/high/b_06_01.pdf
 - occto-2021-ak7-kaitosho-kisairei（setsuzoku-kento-battery）: https://www.occto.or.jp/assets/access/kentou/files/AK7_kisairei_20210113.pdf
 - occto-2020-ck1-jizen-soudan（setsuzoku-kento-battery）: https://www.occto.or.jp/assets/access/kentou/files/CK1_kiairei_20201001.pdf
-- tepco-koatu-tikudenti-fit（setsuzoku-kento-battery）: https://www4.tepco.co.jp/pg/consignment/workshop/procedure/renewable/fit/pdf/koatu_tikudenti.pdf （抽出テキスト未保存：サイト側のアクセス制限で未取得）
+- tepco-koatu-tikudenti-fit（setsuzoku-kento-battery）: https://www4.tepco.co.jp/pg/consignment/workshop/procedure/renewable/fit/pdf/koatu_tikudenti.pdf
 - chuden-tokko-moushikomi-page（setsuzoku-kento-battery）: https://powergrid.chuden.co.jp/goannai/ippan/powerconnection/saiene/sai_high_sp/h_sp_moushikomi/h_sp_mou_kentou/
 - chuden-koatu-moushikomi-page（setsuzoku-kento-battery）: https://powergrid.chuden.co.jp/goannai/ippan/powerconnection/saiene/sai_high/high_moushikomi/h_mou_kentou/
 - greenbattery-2026-insight（setsuzoku-kento-battery）: https://www.greenbattery.co.jp/insight-interconnection
@@ -16,7 +16,7 @@ PDF原典はリポジトリに含めていないため、取得元のURLをこ�
 - scix-2026-column-equipment（setsuzoku-kento-battery）: https://www.scix.co.jp/column-equipment
 - scix-2026-column-study-reply-3（setsuzoku-kento-battery）: https://www.scix.co.jp/column-study-reply-3
 - tohoku-2026-dengen-sen-futankin（setsuzoku-kento-battery）: https://nw.tohoku-epco.co.jp/consignment/absorb/index03.html
-- okiden-2026-futankin（setsuzoku-kento-battery）: http://www.okiden.co.jp/business-support/service/consignment/burden/index.html （抽出テキスト未保存：サイト側のbot対策で未取得）
+- okiden-2026-futankin（kouji-futankin）: http://www.okiden.co.jp/business-support/service/consignment/burden/index.html
 - occto-2026-shishin（kouji-futankin）: https://www.occto.or.jp/assets/occto/article/index/shishin2608_2.pdf
 - meti-2015-hiyofutan-guideline（kouji-futankin）: https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000229782
 - occto-2026-shiharai-jouken（kouji-futankin）: https://www.occto.or.jp/assets/260318_koujifutankin_besshi.pdf
