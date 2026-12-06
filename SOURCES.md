@@ -66,3 +66,6 @@ PDF原典はリポジトリに含めていないため、取得元のURLをこ�
 - occto-2026-access-nagare（setsuzoku-kento-battery）: https://www.occto.or.jp/assets/access_nagare_20260724.pdf
 - occto-2019-keibi-henkou-tenkeirei（simulator）: OCCTO 接続検討申込書の変更典型例（系統用蓄電池）。抽出テキストは simulator/sources/ に保存（取得元URLは調査時の記録なし）
 - chuden-2025-youhikakunin-kisairei（simulator）: 中部電力パワーグリッド 接続検討の要否確認 記載例。抽出テキストは simulator/sources/ に保存（取得元URLは調査時の記録なし）
+- rikuden-2026-access-tokkou（setsuzoku-kento-battery）: https://www.rikuden.co.jp/nw_rule/attach/access_tokkou.pdf
+- chugoku-2026-hoshoukin-news（kouji-futankin）: https://www.energia.co.jp/nw/energy/kaitori/contact/news/20260331.html
+- kansai-2026-supply-construction（kouji-futankin）: https://www.kansai-td.co.jp/application/supply-construction.html
