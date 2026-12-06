@@ -12,6 +12,9 @@ ROOT = Path(__file__).parent
 SITE = ROOT / 'site'
 CSS = (ROOT / 'guide.css').read_text()
 
+# 裏取りゲート: 抜き書きの引用が原文の記載位置になければ生成を止める
+subprocess.run([sys.executable, str(ROOT / 'check-extracts.py')], check=True)
+
 subprocess.run([sys.executable, str(ROOT / 'md2guide.py')], check=True)
 
 def page(title, fragment, css_block):

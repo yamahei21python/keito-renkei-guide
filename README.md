@@ -36,6 +36,7 @@
 - 本番URL: https://keito-renkei-guide.vercel.app （`/`・`/setsuzoku/`・`/futankin/`・`/guide.css`）
 - Vercelプロジェクト: keito-renkei-guide（team: yamahei21pythons-projects）、Git連携 = このリポジトリの main、Root Directory = `site`
 - main に push すれば自動で本番更新される。ガイドを直したら `python3 build-site.py` で site/ を再生成してから push する
+- **裏取りゲート（2026-12-06）**: `build-site.py` は生成前に `check-extracts.py` を実行し、各 extracts.json の引用（全件）が原文の記載行番号の位置に実在しなければ生成を中止する。単独実行も可（`python3 check-extracts.py`、失敗時は終了コード1）
 - **コミット作者の注意**: Vercel はコミット作者が連携アカウントでない private repo のデプロイを BLOCKED する。このrepoで作業するときは作者を `yamahei21python <yamahei21python@gmail.com>` に固定すること（repo-local の user.name / user.email、または `git -c user.name=... -c user.email=...`）
 
 ## 表記ルール（ガイド共通）
